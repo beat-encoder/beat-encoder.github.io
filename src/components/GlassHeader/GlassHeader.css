@@ -1,0 +1,56 @@
+/* Liquid glass header. The site is dark throughout, so there is one theme. */
+.gh-root { position: fixed; inset: 3px 0 auto 0; z-index: 40; color: var(--color-paper); }
+.gh-root :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.gh-container { position: relative; max-width: 72rem; margin: 0 auto; padding: 0 32px;
+  transition: padding .5s ease-out; }
+.gh-bar { position: relative; display: flex; align-items: center; gap: 16px; height: 64px;
+  padding: 0; transition: height .5s ease-out, padding .5s ease-out; }
+.gh-root[data-floating="true"] .gh-container { padding-top: 8px; }
+.gh-root[data-floating="true"] .gh-bar { height: 60px; padding: 0 10px 0 16px; }
+
+/* Fade the layers themselves: opacity on a parent would cut the backdrop
+   off from the page until the fade finished. */
+.gh-glass, .gh-pane, .gh-rim { position: absolute; inset: 0; border-radius: 999px; pointer-events: none; }
+.gh-pane, .gh-rim { opacity: 0; transition: opacity .5s; }
+.gh-pane { overflow: hidden; }
+.gh-rim { box-shadow: inset 0 0 0 1px rgba(255,255,255,.18),
+  inset 1.8px 3px 0 -2px rgba(255,255,255,.4),
+  inset -2px -2px 0 -2px rgba(255,255,255,.2),
+  0 10px 28px -10px rgba(0,0,0,.6); }
+.gh-root[data-floating="true"] :is(.gh-pane, .gh-rim) { opacity: 1; }
+/* Before scrolling the bar sits flat on the hero, like the old header. */
+.gh-root:not([data-floating="true"]) .gh-bar::before { content: ""; position: absolute; inset: 0 -100vw;
+  border-bottom: 1px solid rgba(255,255,255,.07); background: rgba(12,12,13,.35);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); pointer-events: none; }
+
+.gh-brand, .gh-nav, .gh-actions { position: relative; display: flex; align-items: center; }
+.gh-nav { flex: 1; justify-content: center; gap: 8px; font-size: 14px; color: var(--color-fog); list-style: none; padding: 0; }
+.gh-actions { gap: 8px; margin-left: auto; }
+.gh-link { display: block; padding: 8px 12px; border-radius: 999px; white-space: nowrap;
+  transition: background-color .2s, color .2s; }
+.gh-link:hover, .gh-link[aria-current="page"] { background: rgba(255,255,255,.1); color: #fff; }
+
+.gh-burger { display: none; width: 40px; height: 40px; place-content: center; gap: 6px;
+  border-radius: 999px; background: none; border: 0; color: inherit; cursor: pointer; }
+.gh-burger span { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor;
+  transition: transform .2s; }
+.gh-burger[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg); }
+.gh-burger[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg); }
+
+.gh-mobile { position: absolute; left: 16px; right: 16px; top: calc(100% + 8px);
+  max-height: calc(100dvh - 88px); overflow-y: auto; padding: 8px; display: flex; flex-direction: column;
+  background: var(--color-coal); border: 1px solid var(--color-edge); border-radius: 20px;
+  box-shadow: 0 20px 40px -8px rgba(0,0,0,.7); }
+.gh-mobile a { display: block; padding: 14px 12px; border-radius: 12px; color: var(--color-fog); }
+.gh-mobile a:hover { background: rgba(255,255,255,.07); color: #fff; }
+.gh-mobile a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.07); }
+
+@media (max-width: 1023px) {
+  .gh-nav { display: none; }
+  .gh-burger { display: grid; }
+  .gh-container { padding: 0 16px; }
+  .gh-root[data-floating="true"] .gh-bar { padding: 0 6px 0 14px; }
+}
+@media (min-width: 1024px) { .gh-mobile { display: none; } }
+@media (prefers-reduced-motion: reduce) { .gh-root * { transition: none !important; } }

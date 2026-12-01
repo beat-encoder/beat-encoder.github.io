@@ -8,9 +8,11 @@
 		"spectrum": "Spectrum",
 		"verdicts": "Verdicts",
 		"workflow": "Workflow",
-		"glance": "At a glance",
-		"getApp": "Get the app",
-		"language": "Language"
+		"pricing": "Pricing",
+		"language": "Language",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"mobile": "Mobile"
 	},
 	"hero": {
 		"kicker": "FOR DJS WHO TAKE THEIR LIBRARY SERIOUSLY — MAC & WINDOWS",
@@ -198,6 +200,72 @@
 			}
 		]
 	},
+	"pricing": {
+		"metaTitle": "Pricing — Beat Encoder Utilities",
+		"metaDescription": "Beat Encoder Utilities pricing: start free, upgrade to Pro once and keep it forever.",
+		"kicker": "PRICING",
+		"titleA": "Start free.",
+		"titleB": "Pay once, keep it.",
+		"subtitle": "Try the whole app on your own library. Upgrade to Pro when you need the Normalizer, saved analysis and no caps — one payment, no subscription.",
+		"popular": "FOR WORKING DJS",
+		"tiers": [
+			{
+				"name": "Free",
+				"price": "$0",
+				"period": "forever",
+				"blurb": "A real taste of every tool, on your own music.",
+				"cta": "Download free",
+				"features": [
+					"Browse and dry-run any library",
+					"Organizer: up to 300 files per apply",
+					"Spectrum & quality analysis, temporary only",
+					"Everything runs on your computer"
+				]
+			},
+			{
+				"name": "Pro",
+				"price": "$99",
+				"period": "one-time",
+				"blurb": "The full toolkit, with no limits on your library.",
+				"cta": "Get the app, upgrade inside",
+				"features": [
+					"All the features unlocked",
+					"Organizer with no file cap",
+					"Persisted analysis results across sessions",
+					"Volume Normalizer",
+					"Use it on up to 3 of your machines",
+					"The current major version plus 12 months of updates — the version you own never expires"
+				]
+			}
+		],
+		"notIncluded": "Not included",
+		"compareTitle": "Compare plans",
+		"compareFeature": "Feature",
+		"rows": [
+			{
+				"label": "Browse and dry-run",
+				"free": "Unlimited",
+				"pro": "Unlimited"
+			},
+			{
+				"label": "Library Organizer",
+				"free": "300 files per apply",
+				"pro": "Unlimited"
+			},
+			{
+				"label": "Spectrum & quality analysis",
+				"free": "Unlimited",
+				"pro": "Unlimited"
+			},
+			{ "label": "Persisted analysis results", "free": "—", "pro": "Included" },
+			{ "label": "Volume Normalizer", "free": "—", "pro": "Included" },
+			{ "label": "Exports", "free": "3", "pro": "Unlimited" },
+			{ "label": "Machines", "free": "—", "pro": "Up to 3" }
+		],
+		"futureTitle": "What your purchase covers",
+		"future": "Pro is a one-time payment for the current major version, including 12 months of updates. All current features are part of your lifetime license, and you can keep using that version permanently. Future major versions or significant new features may be offered separately, at an additional cost, and are not guaranteed to be included in your purchase.",
+		"note": "Prices in USD. Your music never leaves your computer on any plan. To upgrade, sign in from the Account page inside the app."
+	},
 	"closing": {
 		"kicker": "AT A GLANCE",
 		"titleA": "Feels instant.",
@@ -226,7 +294,11 @@
 				"detail": "x64 & ARM64"
 			}
 		],
-		"source": "Browse the source, issues & roadmap",
+		"pricingKicker": "PRICING",
+		"pricingTitleA": "Start free.",
+		"pricingTitleB": "Pay once, keep it.",
+		"pricingBody": "Try the whole app on your own library. Upgrade to Pro once — no subscription.",
+		"pricingCta": "See pricing & compare plans",
 		"footerTag": "ORGANIZE · GRADE · FIX · LEVEL · PLAY",
 		"footerTools": "Tools",
 		"footerDownload": "Download"
