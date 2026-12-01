@@ -217,7 +217,7 @@
 				"cta": "Download free",
 				"features": [
 					"Browse and dry-run any library",
-					"Organizer: up to 300 files per apply",
+					"Organizer: organize any number of files",
 					"Spectrum & quality analysis, temporary only",
 					"Everything runs on your computer"
 				]
@@ -230,7 +230,7 @@
 				"cta": "Get the app, upgrade inside",
 				"features": [
 					"All the features unlocked",
-					"Organizer with no file cap",
+					"Move VAs to Artists in the Organizer",
 					"Persisted analysis results across sessions",
 					"Volume Normalizer",
 					"Use it on up to 3 of your machines",
@@ -249,9 +249,10 @@
 			},
 			{
 				"label": "Library Organizer",
-				"free": "300 files per apply",
+				"free": "Unlimited",
 				"pro": "Unlimited"
 			},
+			{ "label": "Move VAs to Artists", "free": "—", "pro": "Included" },
 			{
 				"label": "Spectrum & quality analysis",
 				"free": "Unlimited",

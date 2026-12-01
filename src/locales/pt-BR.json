@@ -217,7 +217,7 @@
 				"cta": "Baixe grátis",
 				"features": [
 					"Navegue e pré-visualize qualquer biblioteca",
-					"Organizador: até 300 arquivos por aplicação",
+					"Organizador: organize quantos arquivos quiser",
 					"Análise de espectro e qualidade (resultados temporários)",
 					"Tudo roda no seu computador"
 				]
@@ -230,7 +230,7 @@
 				"cta": "Baixe o app e faça o upgrade nele",
 				"features": [
 					"Todas as funcionalidades desbloqueadas",
-					"Organizador sem limite de arquivos",
+					"Mover VAs para Artistas no Organizador",
 					"Resultados de análise salvos entre sessões",
 					"Normalizador de Volume",
 					"Exportações ilimitadas",
@@ -249,9 +249,10 @@
 			},
 			{
 				"label": "Organizador de Biblioteca",
-				"free": "300 arquivos por aplicação",
+				"free": "Ilimitado",
 				"pro": "Ilimitado"
 			},
+			{ "label": "Mover VAs para Artistas", "free": "—", "pro": "Incluído" },
 			{
 				"label": "Análise de espectro e qualidade",
 				"free": "Ilimitada",
