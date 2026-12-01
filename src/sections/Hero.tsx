@@ -30,18 +30,24 @@ export function Hero() {
       id="top"
       className="noise relative overflow-hidden pt-16"
     >
-      <motion.p
+      <motion.div
         style={{ y: ghostY }}
         aria-hidden
-        initial={{ opacity: 0, x: reduce ? 0 : -120 }}
-        animate={{ opacity: 0.6, x: 0 }}
-        transition={{ duration: 2.2, delay: 0.2, ease }}
-        viewport={{ once: false, margin: "100px" }}
-        className="text-outline pointer-events-none absolute left-2 select-none whitespace-nowrap text-[12vw] font-black leading-none tracking-tighter opacity-60"
+        className="pointer-events-none absolute left-2 select-none"
       >
-        BEAT ENCODER
-      </motion.p>
-      <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-16 md:px-8 md:pt-24">
+        {["BEAT ENCODER", "UTILITIES"].map((word, i) => (
+          <motion.p
+            key={word}
+            initial={{ opacity: 0, x: reduce ? 0 : -120 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 2.2, delay: 0.4 + i * 0.6, ease }}
+            className="text-outline whitespace-nowrap text-[12vw] font-black leading-none tracking-tighter"
+          >
+            {word}
+          </motion.p>
+        ))}
+      </motion.div>
+      <div className="relative mx-auto max-w-6xl px-3 pb-16 pt-10 md:px-8 md:pt-24">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
           <div>
             <motion.div
