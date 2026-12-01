@@ -54,7 +54,7 @@ export function Nav() {
         className="fixed inset-x-0 top-0 z-50 h-[3px] origin-left bg-accent"
         style={{ scaleX }}
       />
-      <header className="fixed inset-x-0 top-[3px] z-40 border-b border-white/[0.07] bg-ink/65 backdrop-blur-md">
+      <header className="fixed inset-x-0 top-0.75 z-40 border-b border-white/[0.07] bg-ink/35 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-5 md:px-8">
           <a href="#top" className="flex items-center gap-2.5">
             <img

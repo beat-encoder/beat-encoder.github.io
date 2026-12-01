@@ -8,7 +8,8 @@ import { ArrowDown, HardDrive, ShieldCheck } from "lucide-react";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { AppMockup } from "../components/AppMockup";
-import { Waveform } from "../components/Waveform";
+
+// import { Waveform } from "../components/Waveform";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -101,7 +102,7 @@ export function Hero() {
               transition={{ delay: 0.35, duration: 0.8 }}
               className="mt-10"
             >
-              <Waveform />
+              {/* <Waveform /> */}
               <div className="mt-6 flex flex-col gap-x-8 gap-y-3">
                 <span className="flex items-center gap-2 text-sm text-muted">
                   <ShieldCheck size={16} className="text-lime" />{" "}

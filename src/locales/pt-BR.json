@@ -18,7 +18,7 @@
 		"titleB": "dominada.",
 		"subtitleA": "Pastas bagunçadas, tags quebradas, músicas que murcham no club.",
 		"subtitleB": "Um app resolve tudo — e você entra em todo set com uma biblioteca em que confia.",
-		"download": "Baixar grátis",
+		"download": "Baixe grátis",
 		"explore": "Conhecer as ferramentas",
 		"trust1": "Sua música nunca sai do seu computador",
 		"trust2": "Privado por padrão — sem uploads",
@@ -68,7 +68,7 @@
 			{
 				"name": "Corretor de Tags",
 				"tagline": "Chega de 'Artista Desconhecido'.",
-				"description": "Nomes faltando, títulos em branco, anos errados — resolvidos. O Beat Encoder sugere os dados certos para cada música, você confere, aprova, e sua biblioteca finalmente faz sentido.",
+				"description": "Nomes faltando, títulos em branco, anos errados — resolvidos. O Beat Encoder Utilities sugere os dados certos para cada música, você confere, aprova, e sua biblioteca finalmente faz sentido.",
 				"bullets": [
 					"Sugestões inteligentes para cada detalhe faltante",
 					"Você aprova cada correção — nada muda pelas suas costas",
@@ -176,17 +176,17 @@
 				"body": "Ser alto não faz uma música ser boa. A sonoridade aparece para ajudar a nivelar seu set — nunca para inflar um veredito."
 			}
 		],
-		"footnote": "E quando falta BPM ou tom numa música, o Beat Encoder estima a partir da própria música — sempre marcado como estimativa, nunca como fato. Seus dados etiquetados sempre vencem."
+		"footnote": "E quando falta BPM ou tom numa música, o Beat Encoder Utilities estima a partir da própria música — sempre marcado como estimativa, nunca como fato. Seus dados etiquetados sempre vencem."
 	},
 	"workflow": {
 		"titleA": "Potência total.",
 		"titleB": "Medo zero.",
-		"subtitle": "Sua biblioteca levou anos para ser construída. O Beat Encoder sabe disso.",
+		"subtitle": "Sua biblioteca levou anos para ser construída. O Beat Encoder Utilities sabe disso.",
 		"stepPrefix": "ETAPA",
 		"steps": [
 			{
 				"title": "Traga sua biblioteca",
-				"body": "Aponte o Beat Encoder para a música que você já tem. Em instantes, cada música é encontrada, avaliada e pronta para explorar — sem uploads, sem burocracia. Basta cadastrar seu e-mail para ativar sua licença."
+				"body": "Aponte o Beat Encoder Utilities para a música que você já tem. Em instantes, cada música é encontrada, avaliada e pronta para explorar — sem uploads, sem burocracia. Basta cadastrar seu e-mail para ativar sua licença."
 			},
 			{
 				"title": "Veja. Aprove. Pronto.",
@@ -212,11 +212,11 @@
 			{ "k": "Plataformas", "v": "macOS & Windows" },
 			{ "k": "Idiomas", "v": "English · Português (BR)" },
 			{ "k": "Visual", "v": "Claro, escuro — ou segue seu sistema" },
-			{ "k": "Preço", "v": "Grátis" }
+			{ "k": "Preço", "v": "Grátis para testar" }
 		],
 		"dlTitleA": "Pronto para limpar",
 		"dlTitleB": "a biblioteca?",
-		"dlBody": "Grátis, e pronto quando você estiver. Baixe, selecione sua biblioteca e veja a bagunça virar uma coleção que dá orgulho de tocar.",
+		"dlBody": "Grátis para testar, e pronto quando você estiver. Baixe, selecione sua biblioteca e veja a bagunça virar uma coleção que dá orgulho de tocar.",
 		"platforms": [
 			{
 				"name": "macOS",

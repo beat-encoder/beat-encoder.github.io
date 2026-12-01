@@ -16,3 +16,7 @@ pnpm preview  # preview the production build
 ## Deploy
 
 Pushing to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the site and deploys `dist/` to GitHub Pages. In the repository settings, set **Pages → Source** to **GitHub Actions**.
+
+## Documentation
+
+Page structure, i18n, animations, content model and download wiring are documented in [`beat-encoder-docs/site/landing-page.md`](https://github.com/beat-encoder/beat-encoder-docs/blob/main/site/landing-page.md) (sibling folder `../beat-encoder-docs` in the workspace). This README is the only doc kept in this repo.

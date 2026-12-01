@@ -68,7 +68,7 @@
 			{
 				"name": "Tag Fixer",
 				"tagline": "No more 'Unknown Artist'.",
-				"description": "Missing names, blank titles, wrong years — fixed. Beat Encoder suggests the right details for every track, you glance, approve, and your library finally makes sense.",
+				"description": "Missing names, blank titles, wrong years — fixed. Beat Encoder Utilities suggests the right details for every track, you glance, approve, and your library finally makes sense.",
 				"bullets": [
 					"Smart suggestions for every missing detail",
 					"You approve each fix — nothing changes behind your back",
@@ -176,17 +176,17 @@
 				"body": "Being loud doesn't make a track good. Loudness is shown to help you level your set — it never inflates a verdict."
 			}
 		],
-		"footnote": "And when a track is missing its BPM or key, Beat Encoder takes an educated guess from the music itself — clearly labelled as an estimate, never presented as fact. Your tagged details always win."
+		"footnote": "And when a track is missing its BPM or key, Beat Encoder Utilitiestakes takes an educated guess from the music itself — clearly labelled as an estimate, never presented as fact. Your tagged details always win."
 	},
 	"workflow": {
 		"titleA": "All the power.",
 		"titleB": "None of the fear.",
-		"subtitle": "Your library took years to build. Beat Encoder treats it that way.",
+		"subtitle": "Your library took years to build. Beat Encoder Utilities treats it that way.",
 		"stepPrefix": "STEP",
 		"steps": [
 			{
 				"title": "Drop in your library",
-				"body": "Point Beat Encoder at the music you already have. In moments, every track is found, graded and ready to explore — no uploads, no fuss. Just sign up with your email to activate your license."
+				"body": "Point Beat Encoder Utilities at the music you already have. In moments, every track is found, graded and ready to explore — no uploads, no fuss. Just sign up with your email to activate your license."
 			},
 			{
 				"title": "Preview. Approve. Done.",
@@ -209,11 +209,11 @@
 			{ "k": "Platforms", "v": "macOS & Windows" },
 			{ "k": "Languages", "v": "English · Português (BR)" },
 			{ "k": "Look & feel", "v": "Light, dark — or match your system" },
-			{ "k": "Price", "v": "Free" }
+			{ "k": "Price", "v": "Free to test" }
 		],
 		"dlTitleA": "Ready to clean up",
 		"dlTitleB": "the crates?",
-		"dlBody": "Free, and ready when you are. Download it, drop in your library, and watch the mess turn into a collection you're proud to play from.",
+		"dlBody": "Free to test, and ready when you are. Download it, drop in your library, and watch the mess turn into a collection you're proud to play from.",
 		"platforms": [
 			{
 				"name": "macOS",
