@@ -8,9 +8,11 @@
 		"spectrum": "Espectro",
 		"verdicts": "Vereditos",
 		"workflow": "Como funciona",
-		"glance": "Em resumo",
-		"getApp": "Baixar o app",
-		"language": "Idioma"
+		"pricing": "Preços",
+		"language": "Idioma",
+		"openMenu": "Abrir menu",
+		"closeMenu": "Fechar menu",
+		"mobile": "Navegação móvel"
 	},
 	"hero": {
 		"kicker": "PARA DJS QUE LEVAM SUA BIBLIOTECA A SÉRIO — MAC & WINDOWS",
@@ -198,6 +200,75 @@
 			}
 		]
 	},
+	"pricing": {
+		"metaTitle": "Preços — Beat Encoder Utilities",
+		"metaDescription": "Preços do Beat Encoder Utilities: comece grátis, faça o upgrade para o Pro uma vez e use para sempre.",
+		"kicker": "PREÇOS",
+		"titleA": "Comece grátis.",
+		"titleB": "Pague uma vez, use para sempre.",
+		"subtitle": "Experimente o app completo com a sua própria biblioteca. Passe para o Pro quando precisar do Normalizador, da análise salva e de uma biblioteca sem limites — um pagamento único, sem assinatura.",
+		"popular": "PARA DJS PROFISSIONAIS",
+		"tiers": [
+			{
+				"name": "Grátis",
+				"price": "US$ 0",
+				"period": "para sempre",
+				"blurb": "Uma amostra de verdade de cada ferramenta, com a sua música.",
+				"cta": "Baixe grátis",
+				"features": [
+					"Navegue e pré-visualize qualquer biblioteca",
+					"Organizador: até 300 arquivos por aplicação",
+					"Análise de espectro e qualidade (resultados temporários)",
+					"Tudo roda no seu computador"
+				]
+			},
+			{
+				"name": "Pro",
+				"price": "US$ 99",
+				"period": "pagamento único",
+				"blurb": "O kit completo, sem limites na sua biblioteca.",
+				"cta": "Baixe o app e faça o upgrade nele",
+				"features": [
+					"Todas as funcionalidades desbloqueadas",
+					"Organizador sem limite de arquivos",
+					"Resultados de análise salvos entre sessões",
+					"Normalizador de Volume",
+					"Exportações ilimitadas",
+					"A versão principal atual mais 12 meses de atualizações — a versão que você comprou nunca expira"
+				]
+			}
+		],
+		"notIncluded": "Não incluído",
+		"compareTitle": "Compare os planos",
+		"compareFeature": "Recurso",
+		"rows": [
+			{
+				"label": "Navegar e pré-visualizar",
+				"free": "Ilimitado",
+				"pro": "Ilimitado"
+			},
+			{
+				"label": "Organizador de Biblioteca",
+				"free": "300 arquivos por aplicação",
+				"pro": "Ilimitado"
+			},
+			{
+				"label": "Análise de espectro e qualidade",
+				"free": "Ilimitada",
+				"pro": "Ilimitada"
+			},
+			{
+				"label": "Resultados de análise salvos",
+				"free": "—",
+				"pro": "Incluído"
+			},
+			{ "label": "Normalizador de Volume", "free": "—", "pro": "Incluído" },
+			{ "label": "Máquinas", "free": "—", "pro": "Até 3" }
+		],
+		"futureTitle": "O que a sua compra inclui",
+		"future": "O Pro é um pagamento único pela versão principal atual, com 12 meses de atualizações. Todas as funcionalidades atuais fazem parte da sua licença vitalícia, e você pode continuar usando essa versão por tempo indeterminado. Futuras versões principais ou novas funcionalidades relevantes poderão ser oferecidas separadamente, com custo adicional, e não estão garantidas na sua compra.",
+		"note": "Preços em dólares americanos. Sua música nunca sai do seu computador em nenhum plano. Para fazer o upgrade, abra Ajustes → Conta e Licença dentro do app."
+	},
 	"closing": {
 		"kicker": "EM RESUMO",
 		"titleA": "Funciona instantaneamente.",
@@ -229,7 +300,11 @@
 				"detail": "x64 & ARM64"
 			}
 		],
-		"source": "Explore o código, issues & roadmap",
+		"pricingKicker": "PREÇOS",
+		"pricingTitleA": "Comece grátis.",
+		"pricingTitleB": "Pague uma vez, use para sempre.",
+		"pricingBody": "Experimente o app completo com a sua própria biblioteca. Passe para o Pro com um pagamento único — sem assinatura.",
+		"pricingCta": "Ver preços & comparar planos",
 		"footerTag": "ORGANIZAR · AVALIAR · CORRIGIR · NIVELAR · TOCAR",
 		"footerTools": "Ferramentas",
 		"footerDownload": "Baixar"

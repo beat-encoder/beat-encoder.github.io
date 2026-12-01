@@ -10,9 +10,15 @@ interface Step {
   body: string;
 }
 
+interface Spec {
+  k: string;
+  v: string;
+}
+
 export function Workflow() {
   const { t } = useTranslation();
   const steps = t("workflow.steps", { returnObjects: true }) as Step[];
+  const specs = t("closing.specs", { returnObjects: true }) as Spec[];
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 55%"] });
@@ -55,6 +61,39 @@ export function Workflow() {
             );
           })}
         </div>
+      </div>
+
+      <div className="mt-24 grid gap-12 border-t border-line pt-24 lg:grid-cols-[1fr_1.1fr]">
+        <div>
+          <p className="font-mono text-xs font-medium text-accent">
+            {t("closing.kicker")}
+          </p>
+          <h3 className="mt-4 text-4xl font-black leading-[1.02] tracking-tight sm:text-5xl">
+            {t("closing.titleA")}
+            <br />
+            {t("closing.titleB")}
+          </h3>
+          <p className="mt-5 max-w-md text-[15px] leading-relaxed text-muted">
+            {t("closing.body")}
+          </p>
+        </div>
+        <dl className="divide-y divide-line border-y border-line">
+          {specs.map((s, i) => (
+            <motion.div
+              key={s.k}
+              initial={{ opacity: 0, x: 18 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: false, margin: "-40px" }}
+              transition={{ duration: 0.45, delay: i * 0.05 }}
+              className="flex items-baseline justify-between gap-6 py-4"
+            >
+              <dt className="font-mono text-xs tracking-wider text-faint">
+                {s.k.toUpperCase()}
+              </dt>
+              <dd className="text-right text-[15px] font-semibold">{s.v}</dd>
+            </motion.div>
+          ))}
+        </dl>
       </div>
     </section>
   );
