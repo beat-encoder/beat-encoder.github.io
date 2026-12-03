@@ -299,12 +299,14 @@
 			{
 				"name": "macOS",
 				"cta": "Download for Mac",
-				"detail": "Apple Silicon & Intel"
+				"detail": "Apple Silicon & Intel",
+				"processors": ["Apple processors", "Intel processors"]
 			},
 			{
 				"name": "Windows",
 				"cta": "Download for Windows",
-				"detail": "x64 & ARM64"
+				"detail": "x64 & ARM64",
+				"processors": ["Intel or AMD processors", "ARM processors"]
 			}
 		],
 		"pricingKicker": "PRICING",

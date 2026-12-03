@@ -37,10 +37,10 @@ const DOWNLOADS =
 export const PLATFORM_DOWNLOADS = [
   [
     { label: "Apple Silicon", href: `${DOWNLOADS}/beat-encoder-mac-arm64.dmg` },
-    { label: "Intel", href: `${DOWNLOADS}/beat-encoder-mac-x64.dmg` },
+    { label: "Intel x64", href: `${DOWNLOADS}/beat-encoder-mac-x64.dmg` },
   ],
   [
-    { label: "x64", href: `${DOWNLOADS}/beat-encoder-windows-x64-setup.exe` },
+    { label: "Intel x64", href: `${DOWNLOADS}/beat-encoder-windows-x64-setup.exe` },
     { label: "ARM64", href: `${DOWNLOADS}/beat-encoder-windows-arm64-setup.exe` },
   ],
 ];

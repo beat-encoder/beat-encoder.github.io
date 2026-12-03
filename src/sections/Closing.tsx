@@ -10,6 +10,8 @@ interface Platform {
   name: string;
   cta: string;
   detail: string;
+  /** Plain-language label above each download, matching PLATFORM_DOWNLOADS. */
+  processors: string[];
 }
 
 export function Closing() {
@@ -49,19 +51,23 @@ export function Closing() {
                       </span>
                     </span>
                   </div>
-                  <div className="mt-5 flex flex-wrap gap-3">
-                    {PLATFORM_DOWNLOADS[i]?.map((d) => (
-                      <a
-                        key={d.href}
-                        href={d.href}
-                        aria-label={`${p.cta} — ${d.label}`}
-                        className="inline-flex items-center gap-2 rounded-full border border-edge px-4 py-2 text-sm font-bold transition-colors hover:border-accent hover:text-accent"
-                      >
-                        <ArrowDownToLine size={16} aria-hidden="true" />
-                        {d.label}
-                      </a>
+                  <ul className="mt-6 space-y-5">
+                    {PLATFORM_DOWNLOADS[i]?.map((d, j) => (
+                      <li key={d.href}>
+                        <p className="mb-2 text-sm font-semibold text-fog">
+                          {p.processors[j]}
+                        </p>
+                        <a
+                          href={d.href}
+                          aria-label={`${p.cta} — ${p.processors[j]} (${d.label})`}
+                          className="inline-flex items-center gap-2 rounded-full border border-edge px-4 py-2 text-sm font-bold transition-colors hover:border-accent hover:text-accent"
+                        >
+                          <ArrowDownToLine size={16} aria-hidden="true" />
+                          {d.label}
+                        </a>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               );
             })}
