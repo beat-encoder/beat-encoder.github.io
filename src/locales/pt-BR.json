@@ -270,6 +270,18 @@
 		"future": "O Pro é um pagamento único pela versão principal atual, com 12 meses de atualizações. Todas as funcionalidades atuais fazem parte da sua licença vitalícia, e você pode continuar usando essa versão por tempo indeterminado. Futuras versões principais ou novas funcionalidades relevantes poderão ser oferecidas separadamente, com custo adicional, e não estão garantidas na sua compra.",
 		"note": "Preços em dólares americanos. Sua música nunca sai do seu computador em nenhum plano. Para fazer o upgrade, abra Ajustes → Conta e Licença dentro do app."
 	},
+	"renew": {
+		"metaTitle": "Renovar atualizações — Beat Encoder Utilities",
+		"metaDescription": "A renovação de atualizações da licença do Beat Encoder Utilities ainda não está disponível.",
+		"kicker": "RENOVAR ATUALIZAÇÕES",
+		"titleA": "A renovação",
+		"titleB": "ainda não está aberta.",
+		"subtitle": "Por enquanto não há nada para pagar ou fazer aqui. A renovação do período de atualizações não está disponível na versão atual.",
+		"keepTitle": "Sua licença continua funcionando",
+		"keep": "O Pro é um pagamento único pela versão principal atual, com 12 meses de atualizações, e você pode continuar usando essa versão por tempo indeterminado.",
+		"download": "Baixar o app",
+		"pricing": "Ver preços"
+	},
 	"closing": {
 		"kicker": "EM RESUMO",
 		"titleA": "Funciona instantaneamente.",

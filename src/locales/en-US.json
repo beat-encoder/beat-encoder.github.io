@@ -267,6 +267,18 @@
 		"future": "Pro is a one-time payment for the current major version, including 12 months of updates. All current features are part of your lifetime license, and you can keep using that version permanently. Future major versions or significant new features may be offered separately, at an additional cost, and are not guaranteed to be included in your purchase.",
 		"note": "Prices in USD. Your music never leaves your computer on any plan. To upgrade, sign in from the Account page inside the app."
 	},
+	"renew": {
+		"metaTitle": "Renew updates — Beat Encoder Utilities",
+		"metaDescription": "License update renewals for Beat Encoder Utilities are not open yet.",
+		"kicker": "RENEW UPDATES",
+		"titleA": "Renewals",
+		"titleB": "aren't open yet.",
+		"subtitle": "There is nothing to pay or do here for now. Renewing your update window isn't available in the current version.",
+		"keepTitle": "Your license keeps working",
+		"keep": "Pro is a one-time payment for the current major version, with 12 months of updates, and you can keep using that version permanently.",
+		"download": "Download the app",
+		"pricing": "See pricing"
+	},
 	"closing": {
 		"kicker": "AT A GLANCE",
 		"titleA": "Feels instant.",

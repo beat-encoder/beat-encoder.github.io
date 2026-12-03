@@ -11,12 +11,13 @@ export default defineConfig({
   server: {
     host: true,
   },
-  // Two static entry points: the landing page and /pricing/ (no client router).
+  // Static entry points: the landing page, /pricing/ and /renew/ (no client router).
   build: {
     rollupOptions: {
       input: {
         main: page("index.html"),
         pricing: page("pricing/index.html"),
+        renew: page("renew/index.html"),
       },
     },
   },
