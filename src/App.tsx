@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Nav } from "./components/Nav";
+import { useScrollToHash } from "./hooks/useScrollToHash";
 import { Closing } from "./sections/Closing";
 import { Grading } from "./sections/Grading";
 import { Hero } from "./sections/Hero";
@@ -10,6 +11,7 @@ import { Workflow } from "./sections/Workflow";
 
 export default function App() {
   const { t, i18n } = useTranslation();
+  useScrollToHash();
 
   useEffect(() => {
     document.title = t("meta.title");
