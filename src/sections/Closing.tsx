@@ -40,7 +40,7 @@ export function Closing() {
               return (
                 <div
                   key={p.name}
-                  className="rounded-xl border border-edge bg-coal p-6"
+                  className="@container rounded-xl border border-edge bg-coal p-6"
                 >
                   <div className="flex items-center gap-4">
                     <Icon size={30} className="shrink-0 text-paper" />
@@ -51,7 +51,9 @@ export function Closing() {
                       </span>
                     </span>
                   </div>
-                  <ul className="mt-6 space-y-5">
+                  {/* Side by side when the card is wide enough, stacked otherwise; keyed to
+                      the card's own width so both cards switch together. */}
+                  <ul className="mt-6 grid gap-5 @xs:grid-cols-2">
                     {PLATFORM_DOWNLOADS[i]?.map((d, j) => (
                       <li key={d.href}>
                         <p className="mb-2 text-sm font-semibold text-fog">
