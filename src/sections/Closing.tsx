@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
-import { Apple, ArrowRight, ArrowUpRight, Monitor } from "lucide-react";
+import { Apple, ArrowDownToLine, ArrowRight, Monitor } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Footer } from "../components/Footer";
+import { PLATFORM_DOWNLOADS } from "../data";
 
 const PLATFORM_ICONS = [Apple, Monitor];
 
@@ -35,22 +36,33 @@ export function Closing() {
             {platforms.map((p, i) => {
               const Icon = PLATFORM_ICONS[i] ?? Monitor;
               return (
-                <a
+                <div
                   key={p.name}
-                  href="https://github.com/beat-encoder/beat-encoder-utilities/releases"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group flex items-center gap-4 rounded-xl border border-edge bg-coal p-6 transition-colors hover:border-accent"
+                  className="rounded-xl border border-edge bg-coal p-6"
                 >
-                  <Icon size={30} className="shrink-0 text-paper" />
-                  <span className="flex-1">
-                    <span className="block text-lg font-bold">{p.cta}</span>
-                    <span className="block text-sm text-faint">
-                      {p.name} · {p.detail}
+                  <div className="flex items-center gap-4">
+                    <Icon size={30} className="shrink-0 text-paper" />
+                    <span className="flex-1">
+                      <span className="block text-lg font-bold">{p.cta}</span>
+                      <span className="block text-sm text-faint">
+                        {p.name} · {p.detail}
+                      </span>
                     </span>
-                  </span>
-                  <ArrowUpRight size={20} className="text-faint transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
-                </a>
+                  </div>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    {PLATFORM_DOWNLOADS[i]?.map((d) => (
+                      <a
+                        key={d.href}
+                        href={d.href}
+                        aria-label={`${p.cta} — ${d.label}`}
+                        className="inline-flex items-center gap-2 rounded-full border border-edge px-4 py-2 text-sm font-bold transition-colors hover:border-accent hover:text-accent"
+                      >
+                        <ArrowDownToLine size={16} aria-hidden="true" />
+                        {d.label}
+                      </a>
+                    ))}
+                  </div>
+                </div>
               );
             })}
           </div>
