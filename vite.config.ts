@@ -9,7 +9,7 @@ const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 // serve the landing page instead, so redirect there too.
 const redirectToSlash: Connect.NextHandleFunction = (req, res, next) => {
   const [path, query] = (req.url ?? "").split("?");
-  if (path !== "/pricing" && path !== "/renew") return next();
+  if (!["/pricing", "/renew", "/terms", "/privacy", "/refunds"].includes(path)) return next();
   res.writeHead(301, { Location: `${path}/${query ? `?${query}` : ""}` });
   res.end();
 };
@@ -30,13 +30,16 @@ export default defineConfig({
   server: {
     host: true,
   },
-  // Static entry points: the landing page, /pricing/ and /renew/ (no client router).
+  // Static entry points: one HTML file per page (no client router).
   build: {
     rollupOptions: {
       input: {
         main: page("index.html"),
         pricing: page("pricing/index.html"),
         renew: page("renew/index.html"),
+        terms: page("terms/index.html"),
+        privacy: page("privacy/index.html"),
+        refunds: page("refunds/index.html"),
       },
     },
   },
