@@ -8,6 +8,7 @@ The home of Beat Encoder Utilities — organize, grade, fix and level your DJ li
 
 ```bash
 pnpm install
+cp .env.example .env.local   # fill in the Paddle values; dev and build need them
 pnpm dev      # http://localhost:5173
 pnpm build    # tsc + vite build → dist/
 pnpm preview  # preview the production build

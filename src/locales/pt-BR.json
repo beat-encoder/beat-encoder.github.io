@@ -224,10 +224,9 @@
 			},
 			{
 				"name": "Pro",
-				"price": "US$ 99",
 				"period": "pagamento único",
 				"blurb": "O kit completo, sem limites na sua biblioteca.",
-				"cta": "Baixe o app e faça o upgrade nele",
+				"cta": "Comprar o Pro",
 				"features": [
 					"Todas as funcionalidades desbloqueadas",
 					"Mover VAs para Artistas no Organizador",
@@ -268,7 +267,18 @@
 		],
 		"futureTitle": "O que a sua compra inclui",
 		"future": "O Pro é um pagamento único pela versão principal atual, com 12 meses de atualizações. Todas as funcionalidades atuais fazem parte da sua licença vitalícia, e você pode continuar usando essa versão por tempo indeterminado. Futuras versões principais ou novas funcionalidades relevantes poderão ser oferecidas separadamente, com custo adicional, e não estão garantidas na sua compra.",
-		"note": "Preços em dólares americanos. Sua música nunca sai do seu computador em nenhum plano. Para fazer o upgrade, abra Ajustes → Conta e Licença dentro do app."
+		"note": "Os preços aparecem na sua moeda local quando disponível, conforme calculados pela Paddle. Use no checkout o mesmo e-mail da sua conta Beat Encoder, para a licença chegar até ela. Sua música nunca sai do seu computador em nenhum plano.",
+		"priceLoading": "Carregando o preço para a sua região…",
+		"priceError": "Não foi possível carregar o preço. Recarregue a página para tentar de novo."
+	},
+	"welcome": {
+		"metaTitle": "Bem-vindo ao Pro — Beat Encoder Utilities",
+		"metaDescription": "Obrigado por comprar o Beat Encoder Utilities Pro.",
+		"kicker": "BEM-VINDO",
+		"titleA": "Obrigado.",
+		"titleB": "Agora, abra o app.",
+		"body": "A Paddle envia o recibo por e-mail. Abra o Beat Encoder Utilities e entre com o mesmo e-mail usado no checkout para usar a sua licença Pro. Ela pode levar alguns minutos para aparecer.",
+		"download": "Baixar o app"
 	},
 	"renew": {
 		"metaTitle": "Renovar atualizações — Beat Encoder Utilities",

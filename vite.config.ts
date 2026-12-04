@@ -1,7 +1,8 @@
 import { fileURLToPath } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
-import { type Connect, defineConfig, type Plugin } from "vite";
+import { type Connect, defineConfig, loadEnv, type Plugin } from "vite";
+import { readPaddleEnv } from "./src/paddle/env.ts";
 
 const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -9,7 +10,7 @@ const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 // serve the landing page instead, so redirect there too.
 const redirectToSlash: Connect.NextHandleFunction = (req, res, next) => {
   const [path, query] = (req.url ?? "").split("?");
-  if (path !== "/pricing" && path !== "/renew") return next();
+  if (path !== "/pricing" && path !== "/renew" && path !== "/welcome") return next();
   res.writeHead(301, { Location: `${path}/${query ? `?${query}` : ""}` });
   res.end();
 };
@@ -24,20 +25,26 @@ const trailingSlash: Plugin = {
   },
 };
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), trailingSlash],
-  base: "/",
-  server: {
-    host: true,
-  },
-  // Static entry points: the landing page, /pricing/ and /renew/ (no client router).
-  build: {
-    rollupOptions: {
-      input: {
-        main: page("index.html"),
-        pricing: page("pricing/index.html"),
-        renew: page("renew/index.html"),
+export default defineConfig(({ mode, isPreview }) => {
+  // Fail loudly rather than build against an unknown Paddle account.
+  if (!isPreview) readPaddleEnv(loadEnv(mode, page("."), "VITE_"));
+
+  return {
+    plugins: [react(), tailwindcss(), trailingSlash],
+    base: "/",
+    server: {
+      host: true,
+    },
+    // Static entry points: the landing page, /pricing/, /renew/ and /welcome/ (no client router).
+    build: {
+      rollupOptions: {
+        input: {
+          main: page("index.html"),
+          pricing: page("pricing/index.html"),
+          renew: page("renew/index.html"),
+          welcome: page("welcome/index.html"),
+        },
       },
     },
-  },
+  };
 });

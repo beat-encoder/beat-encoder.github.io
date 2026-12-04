@@ -4,10 +4,13 @@ import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Footer } from "../components/Footer";
 import { Nav } from "../components/Nav";
+import { openCheckout } from "../paddle/client";
+import { usePrices } from "../paddle/usePrices";
 
 interface Tier {
   name: string;
-  price: string;
+  /** Fixed label for the free tier; paid tiers get theirs from Paddle. */
+  price?: string;
   period: string;
   blurb: string;
   cta: string;
@@ -41,6 +44,8 @@ export default function Pricing() {
   const tiers = t("pricing.tiers", { returnObjects: true }) as Tier[];
   const rows = t("pricing.rows", { returnObjects: true }) as Row[];
 
+  const prices = usePrices();
+
   useEffect(() => {
     document.title = t("pricing.metaTitle");
     const description = document.querySelector('meta[name="description"]');
@@ -67,6 +72,15 @@ export default function Pricing() {
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {tiers.map((tier, i) => {
               const featured = i === 1;
+              const paid = tier.price === undefined;
+              const priceId =
+                prices.status === "ready"
+                  ? prices.tiers.find((p) => p.name === tier.name)?.priceId.lifetime
+                  : undefined;
+              const total = prices.status === "ready" && priceId ? prices.totals[priceId] : undefined;
+              const buttonClass = `mt-8 rounded-full px-5 py-3 text-center text-sm font-bold transition-colors ${
+                featured ? "bg-accent text-white hover:bg-bright" : "bg-paper text-black hover:bg-bone"
+              }`;
               return (
                 <motion.article
                   key={tier.name}
@@ -84,9 +98,16 @@ export default function Pricing() {
                   )}
                   <h2 className="text-lg font-bold">{tier.name}</h2>
                   <p className="mt-4 flex flex-wrap items-baseline gap-x-2">
-                    <span className="whitespace-nowrap text-4xl font-black tracking-tight sm:text-5xl">{tier.price}</span>
+                    <span className="whitespace-nowrap text-4xl font-black tracking-tight sm:text-5xl" aria-live="polite">
+                      {paid ? (total ?? "—") : tier.price}
+                    </span>
                     <span className="text-sm text-faint">{tier.period}</span>
                   </p>
+                  {paid && prices.status !== "ready" && (
+                    <p role="status" className="mt-2 text-sm text-faint">
+                      {t(prices.status === "loading" ? "pricing.priceLoading" : "pricing.priceError")}
+                    </p>
+                  )}
                   <p className="mt-3 text-[15px] text-muted">{tier.blurb}</p>
                   <ul className="mt-6 flex-1 space-y-3 text-[15px]">
                     {tier.features.map((f) => (
@@ -96,16 +117,20 @@ export default function Pricing() {
                       </li>
                     ))}
                   </ul>
-                  <a
-                    href="/#download"
-                    className={`mt-8 rounded-full px-5 py-3 text-center text-sm font-bold transition-colors ${
-                      featured
-                        ? "bg-accent text-white hover:bg-bright"
-                        : "bg-paper text-black hover:bg-bone"
-                    }`}
-                  >
-                    {tier.cta}
-                  </a>
+                  {paid ? (
+                    <button
+                      type="button"
+                      disabled={!total}
+                      onClick={() => priceId && void openCheckout(priceId)}
+                      className={`${buttonClass} cursor-pointer disabled:cursor-not-allowed disabled:opacity-50`}
+                    >
+                      {tier.cta}
+                    </button>
+                  ) : (
+                    <a href="/#download" className={buttonClass}>
+                      {tier.cta}
+                    </a>
+                  )}
                 </motion.article>
               );
             })}
