@@ -135,6 +135,17 @@ export default function Pricing() {
               );
             })}
           </div>
+          <p className="mt-6 text-sm leading-relaxed text-faint">
+            {t("legal.beforeBuying")}{" "}
+            {(["terms", "refunds", "privacy"] as const).map((doc, i) => (
+              <span key={doc}>
+                {i > 0 && " · "}
+                <a className="text-muted underline underline-offset-4 hover:text-white" href={`/${doc}/`}>
+                  {t(`legal.${doc}.title`)}
+                </a>
+              </span>
+            ))}
+          </p>
         </section>
 
         <section className="mx-auto max-w-6xl px-5 pb-24 md:px-8">

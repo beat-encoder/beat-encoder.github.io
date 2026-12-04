@@ -348,5 +348,202 @@
 			"Ajustes"
 		],
 		"ready": "Pronta"
+	},
+	"legal": {
+		"updated": "Última atualização: 4 de dezembro de 2026",
+		"contactLabel": "Contato",
+		"beforeBuying": "Antes de comprar, leia:",
+		"nav": {
+			"terms": "Termos",
+			"privacy": "Privacidade",
+			"refunds": "Reembolsos"
+		},
+		"terms": {
+			"metaTitle": "Termos e Condições — Beat Encoder Utilities",
+			"metaDescription": "Os termos para usar e comprar o Beat Encoder Utilities.",
+			"title": "Termos e Condições",
+			"intro": "Estes termos são um acordo entre você e a Beat Encoder (\"nós\") sobre o aplicativo para desktop Beat Encoder Utilities, este site e os serviços de conta e licença relacionados. Ao baixar, usar ou comprar o app, você os aceita. Dúvidas: beat.encoder@gmail.com.",
+			"sections": [
+				{
+					"heading": "1. O produto",
+					"body": [
+						"O Beat Encoder Utilities é um app para desktop que ajuda DJs a organizar, avaliar, corrigir e nivelar suas bibliotecas de música. Ele exige uma conta. Há um plano gratuito com limites e uma licença Pro paga. Os recursos de cada plano estão descritos na página de preços e no app."
+					]
+				},
+				{
+					"heading": "2. Sua conta",
+					"body": [
+						"Mantenha seguro o acesso ao e-mail usado para entrar. Você é responsável pela atividade na sua conta. A licença fica vinculada ao e-mail da sua conta, então use o mesmo e-mail na compra."
+					]
+				},
+				{
+					"heading": "3. Licença Pro",
+					"body": [
+						"O Pro é um pagamento único. Ele concede uma licença pessoal, não exclusiva e intransferível para usar a versão principal atual do app em até 3 computadores seus, com atualizações dessa versão principal por 12 meses a partir da data da compra. A versão que você possui não expira quando o período de atualizações termina. Versões principais futuras, ou novos recursos relevantes, podem ser vendidos separadamente e não estão incluídos.",
+						"O uso do plano gratuito pode ter limites, inclusive no número de arquivos processados e em um dispositivo ativo por vez."
+					]
+				},
+				{
+					"heading": "4. Pagamentos",
+					"body": [
+						"Nosso processo de pedido é conduzido pelo nosso revendedor online Paddle.com, que é o Merchant of Record (vendedor registrado) de todos os nossos pedidos. A Paddle recebe o pagamento, cobra os impostos aplicáveis, envia o recibo e presta o suporte de pagamento e cobrança. Sua compra também está sujeita aos termos para compradores da Paddle, disponíveis em paddle.com/legal. Os preços aparecem no checkout antes do pagamento."
+					]
+				},
+				{
+					"heading": "5. Reembolsos",
+					"body": [
+						"Você pode pedir reembolso em até 14 dias após a compra. Veja a Política de Reembolso. Quando uma compra é reembolsada ou contestada, a licença concedida por ela termina."
+					]
+				},
+				{
+					"heading": "6. Uso aceitável",
+					"body": [
+						"Não use o app ou nossos serviços para nada ilegal, para violar propriedade intelectual ou outros direitos de terceiros, para fraude ou spam, para compartilhar ou revender sua licença ou conta, para contornar limites de licença ou de dispositivos, nem para sondar, interromper, extrair dados em massa ou inserir código malicioso nos nossos serviços."
+					]
+				},
+				{
+					"heading": "7. Suas músicas e arquivos",
+					"body": [
+						"Suas músicas continuam sendo suas. Você é responsável por ter os direitos sobre os arquivos que processa e por cumprir os termos de qualquer serviço de terceiros que conectar ao app. O app pode mover, renomear e alterar as tags e o áudio dos seus arquivos, portanto mantenha um backup da sua biblioteca."
+					]
+				},
+				{
+					"heading": "8. Nossos direitos",
+					"body": [
+						"Nós e nossos licenciantes somos donos do app, do site, dos serviços e do nome e da marca Beat Encoder. Estes termos concedem uma licença de uso, não a propriedade. Componentes de terceiros incluídos no app continuam sob suas próprias licenças."
+					]
+				},
+				{
+					"heading": "9. Disponibilidade e mudanças",
+					"body": [
+						"Trabalhamos para manter o app e os serviços funcionando, mas não garantimos que serão ininterruptos ou livres de erros. Podemos atualizar, alterar ou descontinuar recursos. O login e a verificação de licença precisam de conexão com a internet de tempos em tempos."
+					]
+				},
+				{
+					"heading": "10. Suspensão e encerramento",
+					"body": [
+						"Podemos suspender ou encerrar seu acesso se você violar estes termos de forma relevante ou repetida, se um pagamento não for concluído, for reembolsado ou contestado, ou se houver risco de fraude ou à segurança. Você pode parar de usar o app a qualquer momento e pedir a exclusão da sua conta."
+					]
+				},
+				{
+					"heading": "11. Garantia e responsabilidade",
+					"body": [
+						"Na medida permitida por lei, o app é fornecido \"no estado em que se encontra\", sem garantias além das que não podem ser excluídas. Não respondemos por danos indiretos ou consequenciais, nem por perda de dados, lucros ou negócios. Nossa responsabilidade total fica limitada ao valor que você pagou pela licença nos 12 meses anteriores à reclamação. Nada nestes termos limita direitos previstos em normas obrigatórias de defesa do consumidor, nem responsabilidades que a lei não permite limitar."
+					]
+				},
+				{
+					"heading": "12. Alterações destes termos",
+					"body": [
+						"Podemos atualizar estes termos. A data acima indica a versão mais recente. Se você continuar usando o app depois que uma alteração entrar em vigor, aceita os novos termos. Alterações não retiram direitos de uma licença já comprada."
+					]
+				}
+			]
+		},
+		"privacy": {
+			"metaTitle": "Política de Privacidade — Beat Encoder Utilities",
+			"metaDescription": "Quais dados pessoais o Beat Encoder Utilities coleta e por quê.",
+			"title": "Política de Privacidade",
+			"intro": "A Beat Encoder é a controladora dos dados pessoais descritos aqui. Para qualquer dúvida ou solicitação sobre privacidade, escreva para beat.encoder@gmail.com.",
+			"sections": [
+				{
+					"heading": "O que fica no seu computador",
+					"body": [
+						"Seus arquivos de música, biblioteca, tags e resultados de análise são processados no seu computador. Não os enviamos. Se você conectar o app a um serviço opcional de terceiros, seus dados de acesso a esse serviço ficam criptografados no seu computador e o app se conecta diretamente a ele."
+					]
+				},
+				{
+					"heading": "Conta e login",
+					"body": [
+						"Seu e-mail, um identificador de conta e quando a conta foi criada e vista pela última vez. Se você entrar com o Google, o Google informa ao nosso serviço de login seu perfil básico, incluindo o e-mail. Finalidade: criar sua conta e autenticar você. Base legal: execução do contrato com você."
+					]
+				},
+				{
+					"heading": "Licenças e dispositivos",
+					"body": [
+						"Sua licença, o período de atualizações, o identificador da transação na Paddle, identificadores embaralhados (com salt e hash) dos seus dispositivos, um rótulo do dispositivo e, em contas gratuitas, o número de arquivos processados. Nomes de arquivos e músicas não são incluídos. Finalidade: entregar a licença e aplicar os limites do plano e de dispositivos. Base legal: execução do contrato e nosso legítimo interesse em evitar abusos."
+					]
+				},
+				{
+					"heading": "Compras",
+					"body": [
+						"A Paddle, como Merchant of Record, coleta seus dados de pagamento e cobrança conforme a política de privacidade dela. Não recebemos os dados completos do seu cartão. Recebemos informações da compra, incluindo seu e-mail, para entregar a licença. Base legal: execução do contrato e cumprimento de obrigações legais."
+					]
+				},
+				{
+					"heading": "Registros técnicos e suporte",
+					"body": [
+						"Nossos servidores registram informações técnicas das requisições, como endereço IP, horário, endereço acessado e erros, para operar e proteger o serviço. Se você nos escrever, guardamos a correspondência para responder. Base legal: nosso legítimo interesse em segurança e suporte."
+					]
+				},
+				{
+					"heading": "Quem recebe os dados",
+					"body": [
+						"Paddle (pagamentos e Merchant of Record); Google Cloud (nossos servidores e banco de dados, localizados no Brasil); Supabase (login); Google (apenas se você escolher entrar com o Google, e para fornecer as fontes deste site); GitHub (hospedagem deste site e dos downloads do app). Também podemos compartilhar dados com consultores profissionais ou com autoridades quando a lei exigir. Não vendemos seus dados."
+					]
+				},
+				{
+					"heading": "Transferências internacionais",
+					"body": [
+						"Alguns fornecedores tratam dados fora do seu país, inclusive nos Estados Unidos. Quando a lei exige, usamos salvaguardas como as cláusulas contratuais padrão oferecidas por esses fornecedores."
+					]
+				},
+				{
+					"heading": "Por quanto tempo guardamos",
+					"body": [
+						"Os dados de conta e licença são mantidos enquanto sua conta existir. Quando você pede a exclusão, nós os excluímos, salvo o que precisamos manter por lei ou para resolver disputas. Registros técnicos e backups são mantidos por tempo limitado; os registros, por cerca de 30 dias. A Paddle guarda os registros de transações conforme a política dela."
+					]
+				},
+				{
+					"heading": "Cookies e armazenamento local",
+					"body": [
+						"Este site guarda no seu navegador o idioma escolhido. Não usa rastreadores de publicidade ou de análise. Páginas com o checkout da Paddle carregam o script da Paddle, que pode usar cookies necessários ao pagamento e à prevenção de fraudes. As fontes são carregadas do Google, que recebe seu endereço IP."
+					]
+				},
+				{
+					"heading": "Seus direitos",
+					"body": [
+						"Conforme o lugar onde você mora, inclusive pela LGPD e pelo GDPR, você pode pedir acesso, correção, exclusão ou portabilidade dos seus dados, restringir ou se opor ao uso e revogar consentimento. Escreva para beat.encoder@gmail.com. Respondemos em até um mês. Você também pode reclamar à autoridade de proteção de dados, como a ANPD no Brasil."
+					]
+				},
+				{
+					"heading": "Segurança e alterações",
+					"body": [
+						"Usamos medidas como conexões criptografadas e acesso restrito para proteger seus dados, embora nenhum sistema seja totalmente seguro. Podemos atualizar esta política; a data acima indica a versão mais recente."
+					]
+				}
+			]
+		},
+		"refunds": {
+			"metaTitle": "Política de Reembolso — Beat Encoder Utilities",
+			"metaDescription": "Reembolso do Beat Encoder Utilities Pro em até 14 dias da compra.",
+			"title": "Política de Reembolso",
+			"intro": "Se o Pro não for para você, é possível receber o dinheiro de volta.",
+			"sections": [
+				{
+					"heading": "Reembolso em 14 dias",
+					"body": [
+						"Você pode pedir o reembolso integral em até 14 dias após a compra, por qualquer motivo."
+					]
+				},
+				{
+					"heading": "Como pedir",
+					"body": [
+						"Acesse paddle.net, ou use o link do recibo da Paddle, e localize o pedido com o e-mail usado no checkout. Você também pode escrever para beat.encoder@gmail.com informando esse e-mail e o número do pedido."
+					]
+				},
+				{
+					"heading": "O que acontece depois",
+					"body": [
+						"A Paddle, Merchant of Record do seu pedido, devolve o valor ao meio de pagamento original. O prazo para aparecer depende do seu banco ou da operadora do cartão. A licença Pro daquela compra termina e a conta volta ao plano gratuito."
+					]
+				},
+				{
+					"heading": "Seus direitos legais",
+					"body": [
+						"Esta política se soma a, e não reduz, qualquer direito de reembolso, arrependimento ou garantia previsto na lei do lugar onde você mora, inclusive após 14 dias se o produto tiver defeito."
+					]
+				}
+			]
+		}
 	}
 }

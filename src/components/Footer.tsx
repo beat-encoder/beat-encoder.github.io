@@ -12,7 +12,7 @@ export function Footer() {
         <span className="font-mono text-[11px] text-dim">
           {t("closing.footerTag")}
         </span>
-        <span className="ml-auto flex gap-6 text-sm text-muted">
+        <span className="ml-auto flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
           <a className="hover:text-white" href="/#tools">
             {t("closing.footerTools")}
           </a>
@@ -21,6 +21,18 @@ export function Footer() {
           </a>
           <a className="hover:text-white" href="/#download">
             {t("closing.footerDownload")}
+          </a>
+          <a className="hover:text-white" href="/terms/">
+            {t("legal.nav.terms")}
+          </a>
+          <a className="hover:text-white" href="/privacy/">
+            {t("legal.nav.privacy")}
+          </a>
+          <a className="hover:text-white" href="/refunds/">
+            {t("legal.nav.refunds")}
+          </a>
+          <a className="hover:text-white" href="mailto:beat.encoder@gmail.com">
+            {t("legal.contactLabel")}
           </a>
           <a
             className="hover:text-white"
