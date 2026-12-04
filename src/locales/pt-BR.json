@@ -217,7 +217,7 @@
 				"cta": "Baixe grátis",
 				"features": [
 					"Navegue e pré-visualize qualquer biblioteca",
-					"Organizador: organize quantos arquivos quiser",
+					"Organizador e Corretor de Tags: até 1.000 arquivos cada, no total",
 					"Análise de espectro e qualidade (resultados temporários)",
 					"Tudo roda no seu computador"
 				]
@@ -249,7 +249,12 @@
 			},
 			{
 				"label": "Organizador de Biblioteca",
-				"free": "Ilimitado",
+				"free": "1.000 arquivos no total",
+				"pro": "Ilimitado"
+			},
+			{
+				"label": "Corretor de Tags",
+				"free": "1.000 arquivos no total",
 				"pro": "Ilimitado"
 			},
 			{ "label": "Mover VAs para Artistas", "free": "—", "pro": "Incluído" },
@@ -264,7 +269,8 @@
 				"pro": "Incluído"
 			},
 			{ "label": "Normalizador de Volume", "free": "—", "pro": "Incluído" },
-			{ "label": "Máquinas", "free": "—", "pro": "Até 3" }
+			{ "label": "Exportações", "free": "3", "pro": "Ilimitadas" },
+			{ "label": "Máquinas", "free": "Uma por vez", "pro": "Até 3" }
 		],
 		"futureTitle": "O que a sua compra inclui",
 		"future": "O Pro é um pagamento único pela versão principal atual, com 12 meses de atualizações. Todas as funcionalidades atuais fazem parte da sua licença vitalícia, e você pode continuar usando essa versão por tempo indeterminado. Futuras versões principais ou novas funcionalidades relevantes poderão ser oferecidas separadamente, com custo adicional, e não estão garantidas na sua compra.",

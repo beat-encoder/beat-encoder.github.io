@@ -217,7 +217,7 @@
 				"cta": "Download free",
 				"features": [
 					"Browse and dry-run any library",
-					"Organizer: organize any number of files",
+					"Organizer and Tag Fixer: up to 1,000 files each, in total",
 					"Spectrum & quality analysis, temporary only",
 					"Everything runs on your computer"
 				]
@@ -249,7 +249,12 @@
 			},
 			{
 				"label": "Library Organizer",
-				"free": "Unlimited",
+				"free": "1,000 files in total",
+				"pro": "Unlimited"
+			},
+			{
+				"label": "Tag Fixer",
+				"free": "1,000 files in total",
 				"pro": "Unlimited"
 			},
 			{ "label": "Move VAs to Artists", "free": "—", "pro": "Included" },
@@ -261,7 +266,7 @@
 			{ "label": "Persisted analysis results", "free": "—", "pro": "Included" },
 			{ "label": "Volume Normalizer", "free": "—", "pro": "Included" },
 			{ "label": "Exports", "free": "3", "pro": "Unlimited" },
-			{ "label": "Machines", "free": "—", "pro": "Up to 3" }
+			{ "label": "Machines", "free": "One at a time", "pro": "Up to 3" }
 		],
 		"futureTitle": "What your purchase covers",
 		"future": "Pro is a one-time payment for the current major version, including 12 months of updates. All current features are part of your lifetime license, and you can keep using that version permanently. Future major versions or significant new features may be offered separately, at an additional cost, and are not guaranteed to be included in your purchase.",
