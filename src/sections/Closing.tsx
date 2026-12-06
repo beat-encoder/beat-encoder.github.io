@@ -16,10 +16,15 @@ interface Platform {
 
 export function Closing() {
   const { t } = useTranslation();
-  const platforms = t("closing.platforms", { returnObjects: true }) as Platform[];
+  const platforms = t("closing.platforms", {
+    returnObjects: true,
+  }) as Platform[];
   return (
     <>
-      <section id="download" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8">
+      <section
+        id="download"
+        className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8"
+      >
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -31,7 +36,7 @@ export function Closing() {
             <br />
             {t("closing.dlTitleB")}
           </h2>
-          <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-muted">
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted">
             {t("closing.dlBody")}
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -79,14 +84,14 @@ export function Closing() {
 
       <section
         id="pricing"
-        className="scroll-mt-24 border-t border-line bg-night"
+        className="scroll-mt-24 px-5 py-16 md:px-8 border-t border-line bg-night"
       >
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, margin: "-80px" }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="mx-auto max-w-6xl px-5 py-24 md:px-8"
+          className="mx-auto max-w-6xl"
         >
           <div>
             <p className="font-mono text-xs font-medium text-accent">

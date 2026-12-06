@@ -48,7 +48,7 @@ export function Hero() {
           </motion.p>
         ))}
       </motion.div>
-      <div className="relative mx-auto max-w-6xl px-3 pb-16 pt-10 md:px-8 md:pt-24">
+      <div className="relative mx-auto max-w-6xl px-3 pb-16 pt-10 md:px-8 md:pt-16">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
           <div>
             <motion.div

@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { BrandText } from "../components/BrandText";
 import { Footer } from "../components/Footer";
 import { Nav } from "../components/Nav";
 
@@ -28,13 +29,15 @@ export default function Legal({ doc }: { doc: LegalDoc }) {
         <article className="mx-auto max-w-3xl px-5 pb-24 pt-36 md:px-8">
           <h1 className="text-4xl font-black tracking-tight sm:text-5xl">{t(`legal.${doc}.title`)}</h1>
           <p className="mt-3 font-mono text-xs text-faint">{t("legal.updated")}</p>
-          <p className="mt-6 text-[15px] leading-relaxed text-fog">{t(`legal.${doc}.intro`)}</p>
+          <p className="mt-6 text-[15px] leading-relaxed text-fog">
+            <BrandText text={t(`legal.${doc}.intro`)} />
+          </p>
           {sections.map((section) => (
             <section key={section.heading} className="mt-10">
               <h2 className="text-lg font-bold">{section.heading}</h2>
               {section.body.map((paragraph) => (
                 <p key={paragraph} className="mt-3 text-[15px] leading-relaxed text-muted">
-                  {paragraph}
+                  <BrandText text={paragraph} />
                 </p>
               ))}
             </section>

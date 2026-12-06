@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { BrandText } from "../components/BrandText";
 import { Footer } from "../components/Footer";
 import { Nav } from "../components/Nav";
 
@@ -24,7 +25,9 @@ export default function Welcome() {
             <br />
             <span className="text-accent">{t("welcome.titleB")}</span>
           </h1>
-          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{t("welcome.body")}</p>
+          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
+            <BrandText text={t("welcome.body")} />
+          </p>
           <a
             href="/#download"
             className="mt-8 inline-block rounded-full bg-accent px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-bright"

@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Check } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { BrandText } from "../components/BrandText";
 import { TOOL_DEFS, type Tool, type TranslatedTool } from "../data";
 
 export function Tools() {
@@ -13,7 +14,7 @@ export function Tools() {
   return (
     <section
       id="tools"
-      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8"
     >
       <div className="flex flex-wrap items-end justify-between gap-6">
         <h2 className="max-w-xl text-4xl font-black leading-[1.02] tracking-tight sm:text-5xl">
@@ -52,9 +53,7 @@ export function Tools() {
                 <tool.icon
                   size={22}
                   className={
-                    selected
-                      ? "text-accent"
-                      : "text-dim group-hover:text-muted"
+                    selected ? "text-accent" : "text-dim group-hover:text-muted"
                   }
                 />
                 <span className="flex-1">
@@ -92,8 +91,8 @@ export function Tools() {
               <h3 className="mt-5 text-3xl font-black tracking-tight">
                 {active.name}
               </h3>
-              <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-fog">
-                {active.description}
+              <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-fog">
+                <BrandText text={active.description} />
               </p>
               <ul className="mt-6 space-y-2.5">
                 {active.bullets.map((b, i) => (
@@ -104,10 +103,7 @@ export function Tools() {
                     transition={{ delay: 0.08 + i * 0.07 }}
                     className="flex items-start gap-2.5 text-sm text-bone"
                   >
-                    <Check
-                      size={16}
-                      className="mt-0.5 shrink-0 text-lime"
-                    />{" "}
+                    <Check size={16} className="mt-0.5 shrink-0 text-lime" />{" "}
                     {b}
                   </motion.li>
                 ))}

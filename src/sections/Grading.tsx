@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { BrandText } from "../components/BrandText";
 
 const TONES = ["#d9f24f", "#d9f24f", "#67e8f9", "#0091ff", "#ff453a"];
 
@@ -20,7 +21,7 @@ export function Grading() {
   return (
     <section
       id="grading"
-      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8"
     >
       <div className="flex flex-wrap items-end justify-between gap-6">
         <h2 className="max-w-xl text-4xl font-black leading-[1.02] tracking-tight sm:text-5xl">
@@ -71,7 +72,7 @@ export function Grading() {
       </div>
 
       <p className="mt-8 max-w-2xl text-sm leading-relaxed text-faint">
-        {t("grading.footnote")}
+        <BrandText text={t("grading.footnote")} />
       </p>
     </section>
   );

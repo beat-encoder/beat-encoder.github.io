@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Beat Encoder Utilities — Sua biblioteca de DJ em outro nível",
-		"description": "Beat Encoder Utilities — o kit de ferramentas para bibliotecas de DJ. Organize, avalie, corrija e nivele suas músicas, tudo localmente."
+		"description": "Beat Encoder Utilities — ferramentas para sua biblioteca de DJ. Organize, avalie, corrija e nivele suas tracks, tudo local."
 	},
 	"nav": {
 		"tools": "Ferramentas",
@@ -15,17 +15,17 @@
 		"mobile": "Navegação móvel"
 	},
 	"hero": {
-		"kicker": "PARA DJS QUE LEVAM SUA BIBLIOTECA A SÉRIO — MAC & WINDOWS",
+		"kicker": "PARA DJS QUE LEVAM A BIBLIOTECA A SÉRIO — MAC & WINDOWS",
 		"titleA": "Sua biblioteca,",
 		"titleB": "dominada.",
-		"subtitleA": "Pastas bagunçadas, tags quebradas, músicas que murcham no club.",
-		"subtitleB": "Um app resolve tudo — e você entra em todo set com uma biblioteca em que confia.",
-		"download": "Baixe grátis",
-		"explore": "Conhecer as ferramentas",
+		"subtitleA": "Pastas bagunçadas, tags erradas, tracks que falham no club.",
+		"subtitleB": "Um app resolve tudo — e você entra em todo set confiando no seu som.",
+		"download": "Baixar grátis",
+		"explore": "Ver as ferramentas",
 		"trust1": "Sua música nunca sai do seu computador",
-		"trust2": "Privado por padrão — sem uploads",
-		"captionLeft": "5 ferramentas · 1 biblioteca · Zero estresse",
-		"captionRight": "Baixe grátis",
+		"trust2": "100% local — sem uploads",
+		"captionLeft": "5 ferramentas · 1 biblioteca · Zero perrengue",
+		"captionRight": "Baixar grátis",
 		"formats": [
 			"FLAC",
 			"MP3",
@@ -42,61 +42,61 @@
 	"tools": {
 		"titleA": "Cinco ferramentas.",
 		"titleB": "Uma biblioteca.",
-		"subtitle": "Toque numa ferramenta e veja o que ela faz por você. Organize uma vez, e o resto — vereditos, tags, volumes — já está resolvido.",
+		"subtitle": "Escolha uma ferramenta e veja o que ela faz. Organize uma vez e o resto — qualidade, tags, volume — já se resolve.",
 		"tabLabel": "Ferramentas",
 		"items": [
 			{
 				"name": "Organizador de Biblioteca",
-				"tagline": "Do caos aos crates em minutos.",
-				"description": "A pasta de downloads que você evita? Arraste para cá, veja exatamente como sua biblioteca vai ficar e assista milhares de músicas irem pro lugar.",
+				"tagline": "Da bagunça aos crates em minutos.",
+				"description": "Aquela pasta de downloads que você vive adiando? Jogue aqui, veja antes como vai ficar e deixe milhares de tracks irem pro lugar certo.",
 				"bullets": [
-					"Sua música, do seu jeito — por gênero, artista, ano e mais",
-					"Nomes bagunçados limpos automaticamente",
-					"Veja o plano completo antes de qualquer mudança"
+					"Suas tracks do seu jeito — por gênero, artista, ano e mais",
+					"Nomes bagunçados identificados automaticamente",
+					"Confira tudo antes de qualquer mudança"
 				],
 				"meta": "FLAC · MP3 · AIFF · WAV · M4A"
 			},
 			{
 				"name": "Espectro & Qualidade",
-				"tagline": "Conheça cada música antes da pista.",
-				"description": "Já tocou uma música que murchou no clube? Nunca mais. Cada música ganha um de cinco vereditos — de Master Lossless Legítimo até Falso Transcode.",
+				"tagline": "Conheça cada track antes da pista.",
+				"description": "Já soltou uma track que morreu no som do club? Nunca mais. Cada arquivo recebe um de cinco vereditos — de Master Lossless real a Transcode falso.",
 				"bullets": [
-					"Um olhar e você sabe se a música entrega",
-					"Transcodes falsos expostos — a extensão do arquivo não engana",
-					"Encontre qualquer música em segundos por artista, gênero ou qualidade"
+					"Em um olhar você sabe se a track entrega o que promete",
+					"Transcodes falsos expostos — a extensão não engana",
+					"Ache qualquer track em segundos por artista, gênero ou nota"
 				],
 				"meta": "5 vereditos · de HQ a Baixo"
 			},
 			{
 				"name": "Corretor de Tags",
 				"tagline": "Chega de 'Artista Desconhecido'.",
-				"description": "Nomes faltando, títulos em branco, anos errados — resolvidos. O Beat Encoder Utilities sugere os dados certos para cada música, você confere, aprova, e sua biblioteca finalmente faz sentido.",
+				"description": "Artista faltando, título em branco, ano errado — resolvido. O Beat Encoder Utilities sugere os dados certos, você confere, aprova e segue em frente.",
 				"bullets": [
-					"Sugestões inteligentes para cada detalhe faltante",
-					"Você aprova cada correção — nada muda pelas suas costas",
+					"Sugestões inteligentes para o que estiver faltando",
+					"Você aprova cada ajuste — nada muda sem você saber",
 					"Seus arquivos ficam exatamente onde estão"
 				],
 				"meta": "Artista · Título · Álbum · Gênero · Ano"
 			},
 			{
 				"name": "Normalizador de Volume",
-				"tagline": "Todas as músicas. Mesma energia.",
-				"description": "Chega de alterar o ganho no meio do set. Escolha um alvo e cada música chega lá: alto e potente para o club, equilibrado para o streaming, conservador para acustica perfeita.",
+				"tagline": "Todas as tracks. Mesma pegada.",
+				"description": "Chega de ficar caçando o gain no meio do set. Escolha um alvo e cada track bate igual: forte pro club, na medida pro streaming ou suave pra ambientes acústicos.",
 				"bullets": [
-					"DJ Master: alto e potente para o club",
-					"Streaming: otimizado para plataformas online",
-					"Conservador: ótimo para os clássicos e ambientes acústicos"
+					"DJ Master: alto e firme pro som do club",
+					"Streaming: na medida certa pras plataformas",
+					"Conservador: ideal para clássicos e som ambiente"
 				],
 				"meta": "Club · Streaming · Conservador"
 			},
 			{
 				"name": "Rekordbox & Playlists",
 				"tagline": "Seu próximo set, quase pronto.",
-				"description": "Sua biblioteca limpa, avaliada e nivelada — pronta para o club. A mágica do Rekordbox e das playlists está a caminho, e sua biblioteca vai estar pronta no dia em que chegar.",
+				"description": "Sua biblioteca limpa, avaliada e nivelada — pronta pro club. A integração com Rekordbox e playlists está chegando, e seu case já vai estar pronto pra ela.",
 				"bullets": [
-					"Feito para o jeito que DJs realmente preparam sets",
-					"Chegando em uma próxima versão",
-					"Baixe agora e seja o primeiro da fila"
+					"Feito pro jeito que DJs realmente montam seus sets",
+					"Chegando nas próximas versões",
+					"Baixe agora e saia na frente"
 				],
 				"meta": "🏗️ Em breve · Prepare-se já"
 			}
@@ -104,99 +104,99 @@
 	},
 	"spectrum": {
 		"kicker": "ESPECTRO & QUALIDADE",
-		"title": "Música fraca fantasiada de premium não tem onde se esconder.",
-		"subtitle": "Um arquivo pode se dizer premium e soar como um rip barato — o rótulo não prova nada. O Beat Encoder Utilities escuta de verdade e te diz, em português claro, quanto cada música realmente vale. Sem achismo, só evidência.",
+		"title": "Track fraca fantasiada de HQ não tem onde se esconder.",
+		"subtitle": "Um arquivo pode dizer que é lossless e soar como rip barato — a extensão não prova nada. O Beat Encoder Utilities analisa o áudio de verdade e mostra o que a track realmente entrega. Sem achismo, só dados.",
 		"metrics": [
 			{
-				"value": "Analisadas",
-				"label": "Qualquer música",
-				"note": "Escolha a música e obtenha um veredito de uma vez"
+				"value": "Analisada",
+				"label": "Qualquer track",
+				"note": "Escolha a track e receba o veredito na hora"
 			},
 			{
-				"value": "Português claro",
+				"value": "Sem rodeios",
 				"label": "Vereditos",
-				"note": "Do master ao transcode falso — sem jargão"
+				"note": "Do master ao transcode falso: direto ao ponto"
 			},
 			{
-				"value": "Detecção antecipada",
-				"label": "Picos estourados",
-				"note": "Distorção achada em casa, não no palco"
+				"value": "Detecção prévia",
+				"label": "Picos no vermelho",
+				"note": "Distorção pega em casa, não na pista"
 			},
 			{
 				"value": "Em segundos",
-				"label": "Achar uma música",
+				"label": "Achar uma track",
 				"note": "Por artista, gênero, qualidade e mais"
 			}
 		],
 		"cardTitle": "Solomun — Home.flac",
-		"cardSub": "Aperte o play. Ouça a diferença.",
+		"cardSub": "Dê o play. Sinta a diferença.",
 		"badge": "Master Lossless Legítimo",
 		"axis": ["Grave", "Médio", "Brilho", "Ar"],
 		"chips": [
-			"Soa tão bem quanto promete",
-			"Pronta para o club",
-			"Sem clipping, sem distorção"
+			"Entrega tudo o que promete",
+			"Pronta pro club",
+			"Sem clipar, sem distorção"
 		]
 	},
 	"grading": {
-		"titleA": "Cada música,",
+		"titleA": "Cada track,",
 		"titleB": "sem disfarce.",
-		"subtitle": "Sem caixa-preta, sem promessas vagas. Cada música recebe um destes vereditos — veja o que cada um significa para o seu set.",
+		"subtitle": "Sem caixa-preta, sem papo furado. Cada track recebe um destes vereditos — veja o que cada um significa pro seu set.",
 		"rows": [
 			{
 				"verdict": "Master Lossless Legítimo",
-				"meaning": "A coisa real — som rico e completo, exatamente como prometido"
+				"meaning": "Som de verdade — rico e limpo, exatamente como prometido"
 			},
 			{
 				"verdict": "MP3 320 kbps Autêntico",
-				"meaning": "Entrega tudo o que o arquivo promete"
+				"meaning": "Entrega tudo o que um 320 kbps promete"
 			},
 			{
 				"verdict": "MP3 Autêntico de Alta Taxa",
-				"meaning": "Um arquivo honesto, com som de espectro cheio — rotulado com sua taxa real"
+				"meaning": "Arquivo honesto e bem definido — rotulado com a taxa real"
 			},
 			{
 				"verdict": "Possível Transcode (~192k)",
-				"meaning": "Fantasiado de premium, mas o som não confirma"
+				"meaning": "Parece arquivo bom no nome, mas o som não sustenta"
 			},
 			{
 				"verdict": "Falso Transcode (Corte em 128k)",
-				"meaning": "Um arquivo barato numa fantasia cara"
+				"meaning": "Rip barato disfarçado de arquivo bom"
 			}
 		],
 		"cards": [
 			{
 				"title": "Estouro no vermelho não passa batido",
-				"body": "Música que clipa no vermelho é sinalizada e perde pontos — alto só vale quando é limpo."
+				"body": "Track que clipa no vermelho é marcada e perde nota — volume alto só vale quando é limpo."
 			},
 			{
 				"title": "Nota máxima se conquista",
-				"body": "O selo HQ é reservado para o melhor do melhor. Bom, Regular e Baixo vêm abaixo — um olhar, decisão instantânea."
+				"body": "O selo HQ fica só pro melhor do melhor. Bom, Regular e Baixo vêm abaixo — bateu o olho, decidiu."
 			},
 			{
-				"title": "Alto nunca finge qualidade",
-				"body": "Ser alto não faz uma música ser boa. A sonoridade aparece para ajudar a nivelar seu set — nunca para inflar um veredito."
+				"title": "Volume alto não é qualidade",
+				"body": "Ser alta não faz uma track ser boa. O volume aparece pra ajudar a nivelar seu set — nunca pra inflar nota."
 			}
 		],
-		"footnote": "E quando falta BPM ou tom numa música, o Beat Encoder Utilities estima a partir da própria música — sempre marcado como estimativa, nunca como fato. Seus dados etiquetados sempre vencem."
+		"footnote": "E quando falta BPM ou tom numa track, o Beat Encoder Utilities estima a partir do áudio — sempre marcado como estimativa, nunca como fato. Suas tags sempre vencem."
 	},
 	"workflow": {
 		"titleA": "Potência total.",
 		"titleB": "Medo zero.",
-		"subtitle": "Sua biblioteca levou anos para ser construída. O Beat Encoder Utilities sabe disso.",
+		"subtitle": "Você levou anos montando sua biblioteca. O Beat Encoder Utilities respeita isso.",
 		"stepPrefix": "ETAPA",
 		"steps": [
 			{
 				"title": "Traga sua biblioteca",
-				"body": "Aponte o Beat Encoder Utilities para a música que você já tem. Em instantes, cada música é encontrada, avaliada e pronta para explorar — sem uploads, sem burocracia. Basta cadastrar seu e-mail para ativar sua licença."
+				"body": "Aponte o Beat Encoder Utilities para as músicas que você já tem. Em instantes, tudo é escaneado, avaliado e fica pronto pra explorar — sem uploads, sem enrolação. Só cadastrar seu e-mail pra ativar a licença."
 			},
 			{
 				"title": "Veja. Aprove. Pronto.",
-				"body": "Nada acontece pelas suas costas. Veja exatamente o que vai mudar, ajuste o que quiser e só aperte o botão quando estiver perfeito."
+				"body": "Nada acontece sem você ver. Confira exatamente o que vai mudar, ajuste o que quiser e só mande rodar quando estiver perfeito."
 			},
 			{
-				"title": "Mudou de ideia? Volte atrás.",
-				"body": "Teste uma estrutura nova e ousada, renomeie com confiança, experimente à vontade. Não amou? Um clique e tudo volta."
+				"title": "Mudou de ideia? Desfaça.",
+				"body": "Teste uma organização nova, renomeie sem medo, experimente à vontade. Não curtiu? Um clique e tudo volta como era."
 			}
 		]
 	},
@@ -206,15 +206,15 @@
 		"kicker": "PREÇOS",
 		"titleA": "Comece grátis.",
 		"titleB": "Pague uma vez, use para sempre.",
-		"subtitle": "Experimente o app completo com a sua própria biblioteca. Passe para o Pro quando precisar do Normalizador, da análise salva e de uma biblioteca sem limites — um pagamento único, sem assinatura.",
+		"subtitle": "Experimente o app completo na sua biblioteca. Passe para o Pro quando precisar do Normalizador, da análise salva e sem limites — pagamento único, sem assinatura.",
 		"popular": "PARA DJS PROFISSIONAIS",
 		"tiers": [
 			{
 				"name": "Grátis",
 				"price": "US$ 0",
 				"period": "para sempre",
-				"blurb": "Uma amostra de verdade de cada ferramenta, com a sua música.",
-				"cta": "Baixe grátis",
+				"blurb": "Um gostinho real de cada ferramenta, com o seu som.",
+				"cta": "Baixar grátis",
 				"features": [
 					"Navegue e pré-visualize qualquer biblioteca",
 					"Organizador e Corretor de Tags: até 1.000 arquivos cada, no total",
@@ -300,9 +300,9 @@
 	},
 	"closing": {
 		"kicker": "EM RESUMO",
-		"titleA": "Funciona instantaneamente.",
-		"titleB": "Privado por natureza.",
-		"body": "Abra o app e pronto: sua biblioteca está lá. Rápido, lindo e inteiramente seu — sua música nunca sai do seu computador. Basta cadastrar seu e-mail para começar. Baixe, solte suas músicas e sinta a diferença no primeiro minuto.",
+		"titleA": "Funciona na hora.",
+		"titleB": "Privado de verdade.",
+		"body": "Abriu o app, sua biblioteca já está lá. Rápido, bonito e só seu — suas músicas nunca saem do computador. Só cadastrar o e-mail para começar. Baixe, solte suas tracks e sinta a diferença no primeiro minuto.",
 		"specs": [
 			{
 				"k": "5 ferramentas em um app",
@@ -316,7 +316,7 @@
 		],
 		"dlTitleA": "Pronto para limpar",
 		"dlTitleB": "a biblioteca?",
-		"dlBody": "Grátis para testar, e pronto quando você estiver. Baixe, selecione sua biblioteca e veja a bagunça virar uma coleção que dá orgulho de tocar.",
+		"dlBody": "Grátis para testar, pronto quando você estiver. Baixe, aponte sua biblioteca e veja a bagunça virar um case que dá orgulho de tocar.",
 		"platforms": [
 			{
 				"name": "macOS",
@@ -335,13 +335,13 @@
 		"pricingTitleA": "Comece grátis.",
 		"pricingTitleB": "Pague uma vez, use para sempre.",
 		"pricingBody": "Experimente o app completo com a sua própria biblioteca. Passe para o Pro com um pagamento único — sem assinatura.",
-		"pricingCta": "Ver preços & comparar planos",
+		"pricingCta": "Ver preços e comparar planos",
 		"footerTag": "ORGANIZAR · AVALIAR · CORRIGIR · NIVELAR · TOCAR",
 		"footerTools": "Ferramentas",
 		"footerDownload": "Baixar"
 	},
 	"mockup": {
-		"badge": "Pronta para tocar",
+		"badge": "Pronta pra tocar",
 		"title": "Organizador de Biblioteca",
 		"subtitle": "Do seu jeito: Gênero → Artista → Ano",
 		"button": "Ver plano",
