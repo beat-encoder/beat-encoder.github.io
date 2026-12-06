@@ -1,7 +1,8 @@
 import { fileURLToPath } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
-import { type Connect, defineConfig, type Plugin } from "vite";
+import { type Connect, defineConfig, loadEnv, type Plugin } from "vite";
+import { readPaddleEnv } from "./src/paddle/env.ts";
 
 const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -9,7 +10,7 @@ const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 // serve the landing page instead, so redirect there too.
 const redirectToSlash: Connect.NextHandleFunction = (req, res, next) => {
   const [path, query] = (req.url ?? "").split("?");
-  if (!["/pricing", "/renew", "/terms", "/privacy", "/refunds"].includes(path)) return next();
+  if (!["/pricing", "/renew", "/welcome", "/terms", "/privacy", "/refunds"].includes(path)) return next();
   res.writeHead(301, { Location: `${path}/${query ? `?${query}` : ""}` });
   res.end();
 };
@@ -24,23 +25,29 @@ const trailingSlash: Plugin = {
   },
 };
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), trailingSlash],
-  base: "/",
-  server: {
-    host: true,
-  },
-  // Static entry points: one HTML file per page (no client router).
-  build: {
-    rollupOptions: {
-      input: {
-        main: page("index.html"),
-        pricing: page("pricing/index.html"),
-        renew: page("renew/index.html"),
-        terms: page("terms/index.html"),
-        privacy: page("privacy/index.html"),
-        refunds: page("refunds/index.html"),
+export default defineConfig(({ mode, isPreview }) => {
+  // Fail loudly rather than build against an unknown Paddle account.
+  if (!isPreview) readPaddleEnv(loadEnv(mode, page("."), "VITE_"));
+
+  return {
+    plugins: [react(), tailwindcss(), trailingSlash],
+    base: "/",
+    server: {
+      host: true,
+    },
+    // Static entry points: one HTML file per page (no client router).
+    build: {
+      rollupOptions: {
+        input: {
+          main: page("index.html"),
+          pricing: page("pricing/index.html"),
+          renew: page("renew/index.html"),
+          welcome: page("welcome/index.html"),
+          terms: page("terms/index.html"),
+          privacy: page("privacy/index.html"),
+          refunds: page("refunds/index.html"),
+        },
       },
     },
-  },
+  };
 });

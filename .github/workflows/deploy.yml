@@ -29,6 +29,10 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+        env:
+          VITE_PADDLE_ENV: ${{ vars.VITE_PADDLE_ENV }}
+          VITE_PADDLE_CLIENT_TOKEN: ${{ vars.VITE_PADDLE_CLIENT_TOKEN }}
+          VITE_PADDLE_PRO_PRICE_ID: ${{ vars.VITE_PADDLE_PRO_PRICE_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
