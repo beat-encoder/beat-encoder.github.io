@@ -328,7 +328,11 @@
 				"name": "Windows",
 				"cta": "Baixar para Windows",
 				"detail": "x64 & ARM64",
-				"processors": ["Processadores Intel ou AMD", "Processadores ARM"]
+				"processors": ["Processadores Intel ou AMD", "Processadores ARM"],
+				"store": {
+					"label": "Baixar na Microsoft Store",
+					"note": "Qualquer processador. Revisado pela Microsoft, com atualizações automáticas."
+				}
 			}
 		],
 		"pricingKicker": "PREÇOS",

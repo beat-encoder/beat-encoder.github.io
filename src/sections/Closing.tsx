@@ -1,8 +1,14 @@
 import { motion } from "framer-motion";
-import { Apple, ArrowDownToLine, ArrowRight, Monitor } from "lucide-react";
+import {
+  Apple,
+  ArrowDownToLine,
+  ArrowRight,
+  Monitor,
+  ShoppingBag,
+} from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Footer } from "../components/Footer";
-import { PLATFORM_DOWNLOADS } from "../data";
+import { MICROSOFT_STORE_URL, PLATFORM_DOWNLOADS } from "../data";
 
 const PLATFORM_ICONS = [Apple, Monitor];
 
@@ -12,6 +18,8 @@ interface Platform {
   detail: string;
   /** Plain-language label above each download, matching PLATFORM_DOWNLOADS. */
   processors: string[];
+  /** Set only for Windows: the Microsoft Store alternative to the installers. */
+  store?: { label: string; note: string };
 }
 
 export function Closing() {
@@ -75,6 +83,20 @@ export function Closing() {
                       </li>
                     ))}
                   </ul>
+                  {p.store && (
+                    <div className="mt-6 border-t border-line pt-5">
+                      <a
+                        href={MICROSOFT_STORE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-bright"
+                      >
+                        <ShoppingBag size={16} aria-hidden="true" />
+                        {p.store.label}
+                      </a>
+                      <p className="mt-2 text-sm text-faint">{p.store.note}</p>
+                    </div>
+                  )}
                 </div>
               );
             })}

@@ -44,3 +44,7 @@ export const PLATFORM_DOWNLOADS = [
     { label: "ARM64", href: `${DOWNLOADS}/beat-encoder-windows-arm64-setup.exe` },
   ],
 ];
+
+// The Microsoft Store listing (Store ID 9PBJ81LT9LRB). The Store installs the
+// right architecture and keeps the app updated, so it sits beside the installers.
+export const MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9PBJ81LT9LRB";
