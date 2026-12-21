@@ -91,14 +91,14 @@
 			},
 			{
 				"name": "Rekordbox & Playlists",
-				"tagline": "Your next set, almost ready.",
-				"description": "Your cleaned, graded, leveled library — ready for the booth. Rekordbox and playlist magic is on its way, and your library will be ready the day it lands.",
+				"tagline": "From your library to your next set.",
+				"description": "Browse your Rekordbox playlists, build new ones from your cleaned and graded library, and send the changes straight back. Beat Encoder backs up your Rekordbox library first and keeps your cues when files move.",
 				"bullets": [
-					"Built for the way DJs actually prepare",
-					"Arriving in a coming release",
-					"Get the app now and be first in line"
+					"Edit Rekordbox playlists and Sync them back, after an automatic backup",
+					"Find the next track by tempo and key, with energy-lift filters",
+					"Moved files keep their cues and history; export any playlist as M3U8"
 				],
-				"meta": "🏗️ Coming soon · Get ready now"
+				"meta": "Playlists · Sync · Compatible tracks · M3U8"
 			}
 		]
 	},
@@ -264,7 +264,7 @@
 			},
 			{ "label": "Persisted analysis results", "free": "—", "pro": "Included" },
 			{ "label": "Volume Normalizer", "free": "—", "pro": "Included" },
-			{ "label": "Exports", "free": "3", "pro": "Unlimited" },
+			{ "label": "Exports", "free": "10", "pro": "Unlimited" },
 			{ "label": "Machines", "free": "One at a time", "pro": "Up to 3" }
 		],
 		"futureTitle": "What your purchase covers",

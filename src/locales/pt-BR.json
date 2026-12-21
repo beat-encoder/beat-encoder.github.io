@@ -91,14 +91,14 @@
 			},
 			{
 				"name": "Rekordbox & Playlists",
-				"tagline": "Seu próximo set, quase pronto.",
-				"description": "Sua biblioteca limpa, avaliada e nivelada — pronta pro club. A integração com Rekordbox e playlists está chegando, e seu case já vai estar pronto pra ela.",
+				"tagline": "Da sua biblioteca direto pro próximo set.",
+				"description": "Veja suas playlists do Rekordbox, monte novas a partir da sua biblioteca limpa e avaliada e mande as mudanças de volta. O Beat Encoder faz backup do seu Rekordbox antes de escrever e preserva seus cues quando arquivos mudam de lugar.",
 				"bullets": [
-					"Feito pro jeito que DJs realmente montam seus sets",
-					"Chegando nas próximas versões",
-					"Baixe agora e saia na frente"
+					"Edite playlists do Rekordbox e sincronize de volta, com backup automático",
+					"Ache a próxima track por BPM e tom, com filtros pra subir ou baixar a energia",
+					"Arquivos movidos mantêm cues e histórico; exporte qualquer playlist em M3U8"
 				],
-				"meta": "🏗️ Em breve · Prepare-se já"
+				"meta": "Playlists · Sync · Tracks compatíveis · M3U8"
 			}
 		]
 	},
@@ -268,7 +268,7 @@
 				"pro": "Incluído"
 			},
 			{ "label": "Normalizador de Volume", "free": "—", "pro": "Incluído" },
-			{ "label": "Exportações", "free": "3", "pro": "Ilimitadas" },
+			{ "label": "Exportações", "free": "10", "pro": "Ilimitadas" },
 			{ "label": "Máquinas", "free": "Uma por vez", "pro": "Até 3" }
 		],
 		"futureTitle": "O que a sua compra inclui",
