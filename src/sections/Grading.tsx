@@ -2,7 +2,15 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { BrandText } from "../components/BrandText";
 
-const TONES = ["#d9f24f", "#d9f24f", "#67e8f9", "#0091ff", "#ff453a"];
+// One per grading.rows entry; the last, Uncertain, has no color of its own.
+const TONES = [
+  "#d9f24f",
+  "#d9f24f",
+  "#67e8f9",
+  "#67e8f9",
+  "#0091ff",
+  "#ff453a",
+];
 
 interface VerdictRow {
   verdict: string;

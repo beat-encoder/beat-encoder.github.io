@@ -59,13 +59,13 @@
 			{
 				"name": "Spectrum & Quality",
 				"tagline": "Know every track before the crowd does.",
-				"description": "Ever dropped a track that sounded thin on a big system? Never again. Every track earns one of five verdicts — from Genuine Lossless Master all the way down to Fake Transcode.",
+				"description": "Ever dropped a track that sounded thin on a big system? Never again. Every track gets one of seven verdicts — from Genuine Lossless Master all the way down to Fake Transcode — and a map of its intro, drops and breakdowns.",
 				"bullets": [
-					"One glance tells you if a track truly delivers",
 					"Fake transcodes exposed — the file extension can't fool it",
+					"See where the intro, drops and breakdowns are, and play from any of them (Pro)",
 					"Find any track in seconds by artist, genre or quality"
 				],
-				"meta": "5 verdicts · HQ to Low"
+				"meta": "7 verdicts · HQ to Low · Track sections"
 			},
 			{
 				"name": "Tag Fixer",
@@ -95,10 +95,11 @@
 				"description": "Browse your Rekordbox playlists, build new ones from your cleaned and graded library, and send the changes straight back. Beat Encoder backs up your Rekordbox library first and keeps your cues when files move.",
 				"bullets": [
 					"Edit Rekordbox playlists and Sync them back, after an automatic backup",
-					"Find the next track by tempo and key, with energy-lift filters",
+					"Find the next track by tempo and key, and hear the transition before you play it (Pro)",
+					"Accept suggested cues and Sync adds them as memory cues, never touching yours (Pro)",
 					"Moved files keep their cues and history; export any playlist as M3U8"
 				],
-				"meta": "Playlists · Sync · Compatible tracks · M3U8"
+				"meta": "Playlists · Sync · Suggested cues · M3U8"
 			}
 		]
 	},
@@ -156,12 +157,20 @@
 				"meaning": "An honest file with a full-spectrum sound — labeled with its true bitrate"
 			},
 			{
+				"verdict": "Suspected ~320k Transcode",
+				"meaning": "A good MP3 saved as lossless — bigger file, same sound"
+			},
+			{
 				"verdict": "Suspected ~192k Transcode",
 				"meaning": "Dressed as premium, but the sound doesn't back it up"
 			},
 			{
 				"verdict": "Fake Transcode (128kbps Cutoff)",
 				"meaning": "A cheap file in an expensive costume"
+			},
+			{
+				"verdict": "Uncertain (Faint Treble Edge)",
+				"meaning": "An MP3 with too little treble to call — we say so instead of guessing"
 			}
 		],
 		"cards": [
@@ -178,7 +187,7 @@
 				"body": "Being loud doesn't make a track good. Loudness is shown to help you level your set — it never inflates a verdict."
 			}
 		],
-		"footnote": "And when a track is missing its BPM or key, Beat Encoder Utilities takes an educated guess from the music itself — clearly labelled as an estimate, never presented as fact. Your tagged details always win."
+		"footnote": "And when a track is missing its BPM or key, Beat Encoder Utilities takes an educated guess from the music itself — clearly labelled as an estimate, never presented as fact. Your tagged details always win. Track sections and suggested cues are estimates too, so you approve each cue."
 	},
 	"workflow": {
 		"titleA": "All the power.",
@@ -232,6 +241,7 @@
 					"Move VAs to Artists in the Organizer",
 					"Persisted analysis results across sessions",
 					"Volume Normalizer",
+					"Track sections, suggested cues and transition preview",
 					"Use it on up to 3 of your machines",
 					"The current major version plus 12 months of updates — the version you own never expires"
 				]
@@ -264,6 +274,11 @@
 			},
 			{ "label": "Persisted analysis results", "free": "—", "pro": "Included" },
 			{ "label": "Volume Normalizer", "free": "—", "pro": "Included" },
+			{
+				"label": "Track sections & suggested cues",
+				"free": "Names only",
+				"pro": "Included"
+			},
 			{ "label": "Exports", "free": "10", "pro": "Unlimited" },
 			{ "label": "Machines", "free": "One at a time", "pro": "Up to 3" }
 		],

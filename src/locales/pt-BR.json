@@ -59,13 +59,13 @@
 			{
 				"name": "Espectro & Qualidade",
 				"tagline": "Conheça cada track antes da pista.",
-				"description": "Já soltou uma track que morreu no som do club? Nunca mais. Cada arquivo recebe um de cinco vereditos — de Master Lossless real a Transcode falso.",
+				"description": "Já soltou uma track que morreu no som do club? Nunca mais. Cada arquivo recebe um de sete vereditos — de Master Lossless real a Transcode falso — e um mapa da intro, dos drops e dos breakdowns.",
 				"bullets": [
-					"Em um olhar você sabe se a track entrega o que promete",
 					"Transcodes falsos expostos — a extensão não engana",
+					"Veja onde ficam a intro, os drops e os breakdowns, e toque a partir de qualquer um (Pro)",
 					"Ache qualquer track em segundos por artista, gênero ou nota"
 				],
-				"meta": "5 vereditos · de HQ a Baixo"
+				"meta": "7 vereditos · de HQ a Baixo · Seções da track"
 			},
 			{
 				"name": "Corretor de Tags",
@@ -95,10 +95,11 @@
 				"description": "Veja suas playlists do Rekordbox, monte novas a partir da sua biblioteca limpa e avaliada e mande as mudanças de volta. O Beat Encoder faz backup do seu Rekordbox antes de escrever e preserva seus cues quando arquivos mudam de lugar.",
 				"bullets": [
 					"Edite playlists do Rekordbox e sincronize de volta, com backup automático",
-					"Ache a próxima track por BPM e tom, com filtros pra subir ou baixar a energia",
+					"Ache a próxima track por BPM e tom, e ouça a transição antes de tocar (Pro)",
+					"Aceite cues sugeridos e o Sync adiciona como memory cues, sem mexer nos seus (Pro)",
 					"Arquivos movidos mantêm cues e histórico; exporte qualquer playlist em M3U8"
 				],
-				"meta": "Playlists · Sync · Tracks compatíveis · M3U8"
+				"meta": "Playlists · Sync · Cues sugeridos · M3U8"
 			}
 		]
 	},
@@ -156,12 +157,20 @@
 				"meaning": "Arquivo honesto e bem definido — rotulado com a taxa real"
 			},
 			{
+				"verdict": "Possível Transcode (~320k)",
+				"meaning": "MP3 bom salvo como lossless — arquivo maior, mesmo som"
+			},
+			{
 				"verdict": "Possível Transcode (~192k)",
 				"meaning": "Parece arquivo bom no nome, mas o som não sustenta"
 			},
 			{
 				"verdict": "Falso Transcode (Corte em 128k)",
 				"meaning": "Rip barato disfarçado de arquivo bom"
+			},
+			{
+				"verdict": "Incerto (Corte Fraco nos Agudos)",
+				"meaning": "MP3 com pouco agudo pra cravar — a gente avisa em vez de chutar"
 			}
 		],
 		"cards": [
@@ -178,7 +187,7 @@
 				"body": "Ser alta não faz uma track ser boa. O volume aparece pra ajudar a nivelar seu set — nunca pra inflar nota."
 			}
 		],
-		"footnote": "E quando falta BPM ou tom numa track, o Beat Encoder Utilities estima a partir do áudio — sempre marcado como estimativa, nunca como fato. Suas tags sempre vencem."
+		"footnote": "E quando falta BPM ou tom numa track, o Beat Encoder Utilities estima a partir do áudio — sempre marcado como estimativa, nunca como fato. Suas tags sempre vencem. Seções da track e cues sugeridos também são estimativas, por isso você aprova cada cue."
 	},
 	"workflow": {
 		"titleA": "Potência total.",
@@ -232,6 +241,7 @@
 					"Mover VAs para Artistas no Organizador",
 					"Resultados de análise salvos entre sessões",
 					"Normalizador de Volume",
+					"Seções da track, cues sugeridos e prévia da transição",
 					"Exportações ilimitadas",
 					"A versão principal atual mais 12 meses de atualizações — a versão que você comprou nunca expira"
 				]
@@ -268,6 +278,11 @@
 				"pro": "Incluído"
 			},
 			{ "label": "Normalizador de Volume", "free": "—", "pro": "Incluído" },
+			{
+				"label": "Seções da track e cues sugeridos",
+				"free": "Só os nomes",
+				"pro": "Incluído"
+			},
 			{ "label": "Exportações", "free": "10", "pro": "Ilimitadas" },
 			{ "label": "Máquinas", "free": "Uma por vez", "pro": "Até 3" }
 		],
