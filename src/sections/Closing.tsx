@@ -7,7 +7,6 @@ import {
   ShoppingBag,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { Footer } from "../components/Footer";
 import { MICROSOFT_STORE_URL, PLATFORM_DOWNLOADS } from "../data";
 
 const PLATFORM_ICONS = [Apple, Monitor];
@@ -31,7 +30,7 @@ export function Closing() {
     <>
       <section
         id="download"
-        className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8"
+        className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20 md:px-8 lg:py-28"
       >
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -106,14 +105,14 @@ export function Closing() {
 
       <section
         id="pricing"
-        className="scroll-mt-24 px-5 py-16 md:px-8 border-t border-line bg-night"
+        className="scroll-mt-20 py-20 lg:py-28 border-t border-line bg-night"
       >
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, margin: "-80px" }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="mx-auto max-w-6xl"
+          className="mx-auto max-w-6xl px-5 md:px-8"
         >
           <div>
             <p className="font-mono text-xs font-medium text-accent">
@@ -136,8 +135,6 @@ export function Closing() {
           </div>
         </motion.div>
       </section>
-
-      <Footer />
     </>
   );
 }

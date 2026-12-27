@@ -29,7 +29,7 @@ export function Grading() {
   return (
     <section
       id="grading"
-      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8"
+      className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20 md:px-8 lg:py-28"
     >
       <div className="flex flex-wrap items-end justify-between gap-6">
         <h2 className="max-w-xl text-4xl font-black leading-[1.02] tracking-tight sm:text-5xl">

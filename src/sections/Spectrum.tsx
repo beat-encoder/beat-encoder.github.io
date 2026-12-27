@@ -20,9 +20,9 @@ export function Spectrum() {
   return (
     <section
       id="spectrum"
-      className="scroll-mt-24 px-5 md:px-8 py-16 border-y border-line bg-night"
+      className="scroll-mt-20 py-20 lg:py-28 border-y border-line bg-night"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-6xl px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:items-center">
           <div>
             <p className="font-mono text-xs font-medium text-accent">
