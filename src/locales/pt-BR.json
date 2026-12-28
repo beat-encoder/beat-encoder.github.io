@@ -90,11 +90,11 @@
 				"meta": "Club · Streaming · Conservador"
 			},
 			{
-				"name": "Rekordbox & Playlists",
+				"name": "Biblioteca de DJ & Playlists",
 				"tagline": "Da sua biblioteca direto pro próximo set.",
-				"description": "Veja suas playlists do Rekordbox, monte novas a partir da sua biblioteca limpa e avaliada e mande as mudanças de volta. O Beat Encoder faz backup do seu Rekordbox antes de escrever e preserva seus cues quando arquivos mudam de lugar.",
+				"description": "Veja as playlists da sua biblioteca de DJ, monte novas com suas tracks já limpas e avaliadas e mande as mudanças de volta. O Beat Encoder faz backup da sua biblioteca de DJ antes de escrever e preserva seus cues quando arquivos mudam de lugar.",
 				"bullets": [
-					"Edite playlists do Rekordbox e sincronize de volta, com backup automático",
+					"Edite suas playlists e sincronize de volta, com backup automático",
 					"Ache a próxima track por BPM e tom, e ouça a transição antes de tocar (Pro)",
 					"Aceite cues sugeridos e o Sync adiciona como memory cues, sem mexer nos seus (Pro)",
 					"Arquivos movidos mantêm cues e histórico; exporte qualquer playlist em M3U8"
@@ -369,7 +369,7 @@
 			"Espectro",
 			"Corretor de Tags",
 			"Normalizador",
-			"Rekordbox",
+			"Playlists",
 			"Ajustes"
 		],
 		"ready": "Pronta"
