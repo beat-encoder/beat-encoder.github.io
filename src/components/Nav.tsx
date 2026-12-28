@@ -51,10 +51,15 @@ const LINKS: {
     ],
   },
   { href: "/pricing/", key: "nav.pricing" },
+  { href: "/documentation/", key: "nav.documentation" },
   { href: "/#download", key: "nav.download" },
 ];
 
-const isCurrent = (href: string) => window.location.pathname === href;
+// The documentation has pages of its own below its link.
+const isCurrent = (href: string) =>
+  href === "/documentation/"
+    ? window.location.pathname.startsWith(href)
+    : window.location.pathname === href;
 
 const GLASS = { tint: "rgba(18, 18, 20, 0.55)", blur: 6, bezel: 18, shift: 14 };
 

@@ -22,6 +22,9 @@ export function Footer() {
           <a className="hover:text-white" href="/pricing/">
             {t("nav.pricing")}
           </a>
+          <a className="hover:text-white" href="/documentation/">
+            {t("nav.documentation")}
+          </a>
           <a className="hover:text-white" href="/#download">
             {t("closing.footerDownload")}
           </a>
