@@ -10,7 +10,7 @@ const page = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 // serve the landing page instead, so redirect there too.
 const redirectToSlash: Connect.NextHandleFunction = (req, res, next) => {
   const [path, query] = (req.url ?? "").split("?");
-  if (!["/pricing", "/renew", "/welcome", "/terms", "/privacy", "/refunds"].includes(path)) return next();
+  if (!["/track-hub", "/mix-studio", "/pricing", "/renew", "/welcome", "/terms", "/privacy", "/refunds"].includes(path)) return next();
   res.writeHead(301, { Location: `${path}/${query ? `?${query}` : ""}` });
   res.end();
 };
@@ -40,6 +40,8 @@ export default defineConfig(({ mode, isPreview }) => {
       rollupOptions: {
         input: {
           main: page("index.html"),
+          trackHub: page("track-hub/index.html"),
+          mixStudio: page("mix-studio/index.html"),
           pricing: page("pricing/index.html"),
           renew: page("renew/index.html"),
           welcome: page("welcome/index.html"),

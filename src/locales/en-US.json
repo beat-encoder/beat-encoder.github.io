@@ -1,72 +1,202 @@
 {
 	"meta": {
-		"title": "Beat Encoder Utilities — Your DJ library, mastered",
-		"description": "Beat Encoder Utilities — the desktop toolkit for DJ libraries. Organize, grade, fix and level your tracks, all locally."
+		"title": "Beat Encoder Utilities — Fix the tracks. Build the mix.",
+		"description": "The desktop app for DJs: get every track in your library ready to play, hear how two of them mix, and send it all to your DJ Library."
 	},
 	"nav": {
-		"tools": "Tools",
-		"spectrum": "Spectrum",
-		"verdicts": "Verdicts",
-		"workflow": "Workflow",
+		"home": "Home",
+		"trackHub": "Track Hub",
+		"mixStudio": "Mix Studio",
 		"pricing": "Pricing",
+		"download": "Download",
 		"language": "Language",
 		"openMenu": "Open menu",
 		"closeMenu": "Close menu",
-		"mobile": "Mobile"
-	},
-	"hero": {
-		"kicker": "FOR DJS WHO TAKE THEIR LIBRARY SERIOUSLY — MAC & WINDOWS",
-		"titleA": "Your DJ library,",
-		"titleB": "mastered.",
-		"subtitleA": "Messy folders, broken tags, tracks that fall apart on a big system.",
-		"subtitleB": "One app puts it all right — so you walk into every set backed by a library you trust.",
-		"download": "Download free",
-		"explore": "Explore the tools",
-		"trust1": "Your music never leaves your computer",
-		"trust2": "Private by design — no uploads",
-		"captionLeft": "5 tools · 1 library · Zero stress",
-		"captionRight": "Free to download",
-		"formats": [
-			"FLAC",
-			"MP3",
-			"AIFF",
-			"WAV",
-			"M4A",
-			"ORGANIZE",
-			"GRADE",
-			"FIX",
-			"LEVEL",
-			"PLAY"
-		]
-	},
-	"tools": {
-		"titleA": "Five tools.",
-		"titleB": "One library.",
-		"subtitle": "Tap a tool and see what it does for you. Organize once, and everything else — grades, tags, levels — is already taken care of.",
-		"tabLabel": "Tools",
-		"items": [
-			{
+		"mobile": "Mobile",
+		"sectionsOf": "{{page}} sections",
+		"sections": {
+			"spectrum": {
+				"name": "Spectrum check",
+				"body": "See what a file is really worth."
+			},
+			"grading": {
+				"name": "Verdicts",
+				"body": "Every track, honestly labeled."
+			},
+			"sections": {
+				"name": "Track sections",
+				"body": "Know where the drop is."
+			},
+			"tags": {
+				"name": "Tag Fixer",
+				"body": "Fill in missing artists, titles and years."
+			},
+			"folders": {
 				"name": "Library Organizer",
-				"tagline": "From chaos to crates in minutes.",
-				"description": "That downloads folder you've been avoiding? Drop it in, see exactly how your library will look, then watch thousands of tracks fall perfectly into place.",
-				"bullets": [
-					"Your music, sorted your way — by genre, artist, year and more",
-					"Messy names cleaned up automatically",
-					"See the full plan before anything moves"
-				],
-				"meta": "FLAC · MP3 · AIFF · WAV · M4A"
+				"body": "Turn loose downloads into tidy folders."
+			},
+			"loudness": {
+				"name": "Volume Normalizer",
+				"body": "Bring every track to the same level."
+			},
+			"next-track": {
+				"name": "Next track",
+				"body": "Find what fits in tempo and key."
+			},
+			"transitions": {
+				"name": "Transitions",
+				"body": "Line up two tracks and hear the mix."
+			},
+			"cues": {
+				"name": "Memory cues",
+				"body": "Mark the mix points in both tracks."
+			},
+			"dj-library": {
+				"name": "Sync",
+				"body": "Send it all back to your DJ Library."
+			}
+		}
+	},
+	"home": {
+		"titleA": "Fix the tracks.",
+		"titleB": "Build the mix.",
+		"subtitle": "One app that gets every track in your library ready to play, then lets you hear how they fit together before the night.",
+		"download": "Download free",
+		"note": "For Mac and Windows. Your music never leaves your computer.",
+		"hub": {
+			"question": "Is this track good enough to play?",
+			"body": "See what each track still needs, then fix it on the spot: sound quality, tags, loudness and folders.",
+			"cta": "See Track Hub",
+			"fixes": [
+				{
+					"was": "track_07_FINAL(2)",
+					"now": "Oska Renn — Low Tide"
+				},
+				{
+					"was": "Unknown Artist",
+					"now": "Tessel"
+				},
+				{
+					"was": "−14.2 LUFS",
+					"now": "−9.0 LUFS"
+				},
+				{
+					"was": "“320 kbps”, they said",
+					"now": "Fake, and caught"
+				}
+			]
+		},
+		"mix": {
+			"question": "What do I play after it?",
+			"body": "Find the next track by tempo and key, hear the two together, and send playlists and cues to your DJ Library.",
+			"cta": "See Mix Studio",
+			"set": [
+				"Night Signal",
+				"Low Tide",
+				"Ember Line",
+				"Glass Hours"
+			]
+		},
+		"safe": {
+			"title": "Your library took years. We treat it that way.",
+			"items": [
+				{
+					"title": "Nothing changes until you say so",
+					"body": "You see every move, tag and cue before it happens."
+				},
+				{
+					"title": "Moved files can go back",
+					"body": "Tried a new folder structure and changed your mind? One click puts the files back."
+				},
+				{
+					"title": "Your library is backed up first",
+					"body": "Before every Sync. The cues you already have are never touched."
+				},
+				{
+					"title": "Nothing is uploaded",
+					"body": "Your music is analyzed on your own computer. FLAC, MP3, AIFF, WAV and M4A."
+				}
+			]
+		}
+	},
+	"hub": {
+		"meta": {
+			"title": "Track Hub — Beat Encoder Utilities",
+			"description": "See what every track in your DJ library still needs, and fix quality, tags, loudness and folders on one screen."
+		},
+		"titleA": "Every track,",
+		"titleB": "ready to play.",
+		"subtitle": "All your music on one screen, with what each track still needs. Pick the tracks, fix them, move on.",
+		"beta": "Track Hub is in beta. Turn it on in Settings with “Use Track Hub”. Every tool on this page also works on its own screen. The tracks above are made up.",
+		"demo": {
+			"tiles": {
+				"all": "All tracks",
+				"analyze": "Not analyzed",
+				"normalize": "Off-target loudness",
+				"fixTags": "Tag issues",
+				"organize": "To organize"
+			},
+			"actions": {
+				"analyze": "Analyze",
+				"normalize": "Normalize",
+				"fixTags": "Fix tags",
+				"organize": "Organize"
+			},
+			"quality": [
+				"Lossless",
+				"320 kbps",
+				"Fake"
+			],
+			"ready": "Ready to play",
+			"replace": "Worth replacing",
+			"hint": "Try it: pick something that needs work.",
+			"allDone": "Five are ready to play. One is a fake, and now you know.",
+			"picked_one": "{{count}} track selected",
+			"picked_other": "{{count}} tracks selected"
+		},
+		"tags": [
+			{
+				"field": "Artist",
+				"was": "Unknown Artist",
+				"now": "Tessel"
 			},
 			{
-				"name": "Spectrum & Quality",
-				"tagline": "Know every track before the crowd does.",
-				"description": "Ever dropped a track that sounded thin on a big system? Never again. Every track gets one of seven verdicts — from Genuine Lossless Master all the way down to Fake Transcode — and a map of its intro, drops and breakdowns.",
-				"bullets": [
-					"Fake transcodes exposed — the file extension can't fool it",
-					"See where the intro, drops and breakdowns are, and play from any of them (Pro)",
-					"Find any track in seconds by artist, genre or quality"
-				],
-				"meta": "7 verdicts · HQ to Low · Track sections"
+				"field": "Title",
+				"was": "02 - ember line [master]",
+				"now": "Ember Line"
 			},
+			{
+				"field": "Year",
+				"was": "0",
+				"now": "2024"
+			}
+		],
+		"pro": "{{name}} is part of Pro.",
+		"folders": [
+			"Melodic House",
+			"Oska Renn",
+			"2025",
+			"Low Tide.flac"
+		],
+		"sections": {
+			"title": "Know where the drop is before you load it.",
+			"body": "Every analyzed track gets a map, from intro to outro. Play from any part, and accept the cues the app suggests to have them added to your DJ Library.",
+			"note": "Section times, playing from a section and suggested cues are part of Pro. They are estimates, so nothing is added until you approve it.",
+			"picture": "A track drawn as its parts: intro, groove, breakdown, build-up, drop, breakdown, drop and outro",
+			"parts": {
+				"intro": "Intro",
+				"groove": "Groove",
+				"breakdown": "Breakdown",
+				"buildup": "Build-up",
+				"drop": "Drop",
+				"outro": "Outro"
+			}
+		},
+		"next": {
+			"title": "Tracks ready? Now put them together.",
+			"cta": "See Mix Studio"
+		},
+		"jobs": [
 			{
 				"name": "Tag Fixer",
 				"tagline": "No more 'Unknown Artist'.",
@@ -75,8 +205,17 @@
 					"Smart suggestions for every missing detail",
 					"You approve each fix — nothing changes behind your back",
 					"Your files stay exactly where they are"
-				],
-				"meta": "Artist · Title · Album · Genre · Year"
+				]
+			},
+			{
+				"name": "Library Organizer",
+				"tagline": "From chaos to order in minutes.",
+				"description": "That downloads folder you've been avoiding? Drop it in, see exactly how your library will look, then watch thousands of tracks fall perfectly into place.",
+				"bullets": [
+					"Your music, sorted your way — by genre, artist, year and more",
+					"Messy names cleaned up automatically",
+					"See the full plan before anything moves"
+				]
 			},
 			{
 				"name": "Volume Normalizer",
@@ -86,22 +225,106 @@
 					"DJ Master: tuned loud and proud for club systems",
 					"Streaming: spot-on for every platform",
 					"Conservative: great for classics and acoustic settings"
-				],
-				"meta": "Club · Streaming · Conservative"
-			},
-			{
-				"name": "DJ Library & Playlists",
-				"tagline": "From your library to your next set.",
-				"description": "Browse the playlists in your DJ Library, build new ones from your cleaned and graded tracks, and send the changes straight back. Beat Encoder backs up your DJ Library first and keeps your cues when files move.",
-				"bullets": [
-					"Edit your playlists and Sync them back, after an automatic backup",
-					"Find the next track by tempo and key, and hear the transition before you play it (Pro)",
-					"Accept suggested cues and Sync adds them as memory cues, never touching yours (Pro)",
-					"Moved files keep their cues and history; export any playlist as M3U8"
-				],
-				"meta": "Playlists · Sync · Suggested cues · M3U8"
+				]
 			}
 		]
+	},
+	"mix": {
+		"meta": {
+			"title": "Mix Studio — Beat Encoder Utilities",
+			"description": "Line up two tracks bar by bar, hear the mix, and send playlists and cues to your DJ Library."
+		},
+		"titleA": "Hear the mix",
+		"titleB": "before the dancefloor does.",
+		"subtitle": "Line up two tracks bar by bar, listen to them together and keep the transition. Then send your playlists and cues to your DJ Library.",
+		"demo": {
+			"hint": "Try it: the incoming track is one beat late. Move it until the kicks line up.",
+			"out": "Out",
+			"move": "Move the incoming track",
+			"beat": "beat",
+			"fade": "Fade",
+			"bassSwap": "Bass swap",
+			"lined": "Lined up, kick on kick",
+			"off_one": "{{count}} beat off",
+			"off_other": "{{count}} beats off",
+			"clash": "Low ends overlap in {{count}} of {{of}} bars.",
+			"swapped": "The bass swap takes care of it.",
+			"picture": "Two made-up tracks stacked on one bar grid. The outgoing one fades down while the incoming one comes up, and the bass changes over in the middle.",
+			"in": "In"
+		},
+		"pick": {
+			"title": "Start with the right next track.",
+			"body": "Mix Studio looks through your own library for tracks that fit in tempo and key. You choose where the energy goes.",
+			"label": "Energy move",
+			"from": "From",
+			"leads": "From 8A this leads to {{keys}}",
+			"moves": {
+				"all": {
+					"name": "All compatible",
+					"body": "Same key or right next to it. The safe, smooth choice."
+				},
+				"diagonal": {
+					"name": "Diagonal",
+					"body": "A change of mood that still fits, brighter or darker."
+				},
+				"boost": {
+					"name": "+2 Energy boost",
+					"body": "A clear lift for peak time. Keep the blend short."
+				},
+				"semitone": {
+					"name": "+7 Semitone lift",
+					"body": "The biggest lift, like a last-chorus key change. Cut fast."
+				}
+			}
+		},
+		"lineUp": {
+			"title": "Then make the two of them fit.",
+			"items": [
+				{
+					"title": "Slide by bars, or by single beats",
+					"body": "Drag either track until the drops line up. When the beat grid in your DJ Library counts from the wrong beat, go beat by beat."
+				},
+				{
+					"title": "See the bass clash first",
+					"body": "Bars where both low ends play are marked in red, so you know where it would turn to mud."
+				},
+				{
+					"title": "Listen with a fade and a bass swap",
+					"body": "Both tracks play in time, with their pitch kept. Turn the fade or the bass swap off to hear the difference."
+				},
+				{
+					"title": "Keep the ones that work",
+					"body": "Save a transition and it's there whenever those two tracks meet, in any playlist."
+				}
+			]
+		},
+		"cues": {
+			"title": "Take the plan to the decks.",
+			"body": "Add memory cues where the transition starts and where the bass swaps, in both tracks. In your DJ Library, each one is named after the other track.",
+			"limit": "A track in your DJ Library holds up to ten memory cues. If one is full, the app tells you which cues are still waiting."
+		},
+		"sync": {
+			"title": "Back into your DJ Library, safely.",
+			"steps": [
+				{
+					"title": "Look",
+					"body": "See every playlist, track and cue that will change."
+				},
+				{
+					"title": "Back up",
+					"body": "Your DJ Library is copied first, every time."
+				},
+				{
+					"title": "Write and check",
+					"body": "Changes go in all at once. If the check fails, the backup is put back."
+				}
+			],
+			"also": "Files that moved keep their cues. Using other software? Any playlist also exports as M3U8."
+		},
+		"next": {
+			"title": "Not sure the tracks are good enough yet?",
+			"cta": "See Track Hub"
+		}
 	},
 	"spectrum": {
 		"kicker": "SPECTRUM & QUALITY",
@@ -132,7 +355,12 @@
 		"cardTitle": "Solomun — Home.flac",
 		"cardSub": "Press play. Hear the difference.",
 		"badge": "Genuine Lossless Master",
-		"axis": ["Deep", "Warm", "Bright", "Airy"],
+		"axis": [
+			"Deep",
+			"Warm",
+			"Bright",
+			"Airy"
+		],
 		"chips": [
 			"Sounds as good as it claims",
 			"Ready for the club",
@@ -188,26 +416,6 @@
 			}
 		],
 		"footnote": "And when a track is missing its BPM or key, Beat Encoder Utilities takes an educated guess from the music itself — clearly labelled as an estimate, never presented as fact. Your tagged details always win. Track sections and suggested cues are estimates too, so you approve each cue."
-	},
-	"workflow": {
-		"titleA": "All the power.",
-		"titleB": "None of the fear.",
-		"subtitle": "Your library took years to build. Beat Encoder Utilities treats it that way.",
-		"stepPrefix": "STEP",
-		"steps": [
-			{
-				"title": "Drop in your library",
-				"body": "Point Beat Encoder Utilities at the music you already have. In moments, every track is found, graded and ready to explore — no uploads, no fuss. Just sign up with your email to activate your license."
-			},
-			{
-				"title": "Preview. Approve. Done.",
-				"body": "Nothing ever happens behind your back. See exactly what will change, tweak anything you like, and only press go when it looks perfect."
-			},
-			{
-				"title": "Changed your mind? Undo it.",
-				"body": "Try a bold new structure, rename with confidence, experiment freely. If you don't love it, one click takes you right back."
-			}
-		]
 	},
 	"pricing": {
 		"metaTitle": "Pricing — Beat Encoder Utilities",
@@ -266,21 +474,41 @@
 				"free": "1,000 files in total",
 				"pro": "Unlimited"
 			},
-			{ "label": "Move VAs to Artists", "free": "—", "pro": "Included" },
+			{
+				"label": "Move VAs to Artists",
+				"free": "—",
+				"pro": "Included"
+			},
 			{
 				"label": "Spectrum & quality analysis",
 				"free": "Unlimited",
 				"pro": "Unlimited"
 			},
-			{ "label": "Persisted analysis results", "free": "—", "pro": "Included" },
-			{ "label": "Volume Normalizer", "free": "—", "pro": "Included" },
+			{
+				"label": "Persisted analysis results",
+				"free": "—",
+				"pro": "Included"
+			},
+			{
+				"label": "Volume Normalizer",
+				"free": "—",
+				"pro": "Included"
+			},
 			{
 				"label": "Track sections & suggested cues",
 				"free": "Names only",
 				"pro": "Included"
 			},
-			{ "label": "Exports", "free": "10", "pro": "Unlimited" },
-			{ "label": "Machines", "free": "One at a time", "pro": "Up to 3" }
+			{
+				"label": "Exports",
+				"free": "10",
+				"pro": "Unlimited"
+			},
+			{
+				"label": "Machines",
+				"free": "One at a time",
+				"pro": "Up to 3"
+			}
 		],
 		"futureTitle": "What your purchase covers",
 		"future": "Pro is a one-time payment for the current major version, including 12 months of updates. All current features are part of your lifetime license, and you can keep using that version permanently. Future major versions or significant new features may be offered separately, at an additional cost, and are not guaranteed to be included in your purchase.",
@@ -310,18 +538,6 @@
 		"pricing": "See pricing"
 	},
 	"closing": {
-		"kicker": "AT A GLANCE",
-		"titleA": "Feels instant.",
-		"titleB": "Stays private.",
-		"body": "Open it and your library is just… there. Fast, gorgeous, and entirely yours — your music never leaves your computer. Just sign up with your email to get started. Download, drop in your tracks, and feel the difference in the first minute.",
-		"specs": [
-			{ "k": "5 Tools in one app", "v": "organize, grade, fix, level, play" },
-			{ "k": "Your formats", "v": "FLAC · MP3 · AIFF · WAV · M4A" },
-			{ "k": "Platforms", "v": "macOS & Windows" },
-			{ "k": "Languages", "v": "English · Português (BR)" },
-			{ "k": "Look & feel", "v": "Light, dark — or match your system" },
-			{ "k": "Price", "v": "Free to test" }
-		],
 		"dlTitleA": "Ready to clean up",
 		"dlTitleB": "the crates?",
 		"dlBody": "Free to test, and ready when you are. Download it, drop in your library, and watch the mess turn into a collection you're proud to play from.",
@@ -330,13 +546,19 @@
 				"name": "macOS",
 				"cta": "Download for Mac",
 				"detail": "Apple Silicon & Intel",
-				"processors": ["Apple processors", "Intel processors"]
+				"processors": [
+					"Apple processors",
+					"Intel processors"
+				]
 			},
 			{
 				"name": "Windows",
 				"cta": "Download for Windows",
 				"detail": "x64 & ARM64",
-				"processors": ["Intel or AMD processors", "ARM processors"],
+				"processors": [
+					"Intel or AMD processors",
+					"ARM processors"
+				],
 				"store": {
 					"label": "Get it from Microsoft Store",
 					"note": "Any processor. Reviewed by Microsoft, with automatic updates."
@@ -349,23 +571,7 @@
 		"pricingBody": "Try the whole app on your own library. Upgrade to Pro once — no subscription.",
 		"pricingCta": "See pricing & compare plans",
 		"footerTag": "ORGANIZE · GRADE · FIX · LEVEL · PLAY",
-		"footerTools": "Tools",
 		"footerDownload": "Download"
-	},
-	"mockup": {
-		"badge": "Ready to play",
-		"title": "Library Organizer",
-		"subtitle": "Your way: Genre → Artist → Year",
-		"button": "Run plan",
-		"nav": [
-			"Organizer",
-			"Spectrum",
-			"Tag Fixer",
-			"Normalizer",
-			"Playlists",
-			"Settings"
-		],
-		"ready": "Ready"
 	},
 	"legal": {
 		"updated": "Last updated: 4 December 2026",

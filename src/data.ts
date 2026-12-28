@@ -1,33 +1,3 @@
-import {
-  AudioLines,
-  FolderSync,
-  ListMusic,
-  Tags,
-  Volume2,
-  type LucideIcon,
-} from "lucide-react";
-
-export interface TranslatedTool {
-  name: string;
-  tagline: string;
-  description: string;
-  bullets: string[];
-  meta: string;
-}
-
-export interface Tool extends TranslatedTool {
-  id: string;
-  icon: LucideIcon;
-}
-
-export const TOOL_DEFS: Array<{ id: string; icon: LucideIcon }> = [
-  { id: "organizer", icon: FolderSync },
-  { id: "spectrum", icon: AudioLines },
-  { id: "tagfix", icon: Tags },
-  { id: "normalizer", icon: Volume2 },
-  { id: "playlists", icon: ListMusic },
-];
-
 // Installers live in GitHub Releases on this repo under fixed names, uploaded by
 // beat-encoder-docs/release/11-publish-installers.sh; "latest" follows the newest
 // release. Order matches closing.platforms in the locale files (macOS, Windows).

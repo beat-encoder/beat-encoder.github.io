@@ -13,8 +13,11 @@ export function Footer() {
           {t("closing.footerTag")}
         </span>
         <span className="ml-auto flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
-          <a className="hover:text-white" href="/#tools">
-            {t("closing.footerTools")}
+          <a className="hover:text-white" href="/track-hub/">
+            {t("nav.trackHub")}
+          </a>
+          <a className="hover:text-white" href="/mix-studio/">
+            {t("nav.mixStudio")}
           </a>
           <a className="hover:text-white" href="/pricing/">
             {t("nav.pricing")}
