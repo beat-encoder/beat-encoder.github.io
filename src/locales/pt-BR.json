@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Beat Encoder Utilities — Acerte as tracks. Monte o mix.",
-		"description": "O app para DJs: deixe cada track pronta pra tocar, ouça como duas delas combinam e mande tudo pro Rekordbox."
+		"description": "O app para DJs: deixe cada track pronta pra tocar, ouça como duas delas combinam e mande tudo pra sua biblioteca de DJ."
 	},
 	"nav": {
 		"home": "Início",
@@ -88,7 +88,7 @@
 		},
 		"mix": {
 			"question": "O que eu toco depois dela?",
-			"body": "Ache a próxima track por BPM e tom, ouça as duas juntas e mande playlists e cues pro Rekordbox.",
+			"body": "Ache a próxima track por BPM e tom, ouça as duas juntas e mande playlists e cues pra sua biblioteca de DJ.",
 			"cta": "Conhecer o Mix Studio",
 			"set": [
 				"Night Signal",
@@ -109,7 +109,7 @@
 					"body": "Testou uma organização nova e não curtiu? Um clique põe os arquivos de volta."
 				},
 				{
-					"title": "Backup do Rekordbox primeiro",
+					"title": "Backup da sua biblioteca primeiro",
 					"body": "Antes de cada Sync. Os cues que você já tem nunca são alterados."
 				},
 				{
@@ -180,7 +180,7 @@
 		],
 		"sections": {
 			"title": "Saiba onde está o drop antes de carregar a track.",
-			"body": "Cada track analisada ganha um mapa, da intro ao outro. Toque a partir de qualquer parte e aceite os cues que o app sugere para levá-los ao Rekordbox.",
+			"body": "Cada track analisada ganha um mapa, da intro ao outro. Toque a partir de qualquer parte e aceite os cues que o app sugere para levá-los à sua biblioteca de DJ.",
 			"note": "Os tempos das seções, tocar a partir delas e os cues sugeridos fazem parte do Pro. São estimativas, por isso nada é adicionado sem a sua aprovação.",
 			"picture": "Uma track desenhada em partes: intro, groove, breakdown, build-up, drop, breakdown, drop e outro",
 			"parts": {

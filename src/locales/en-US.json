@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Beat Encoder Utilities — Fix the tracks. Build the mix.",
-		"description": "The desktop app for DJs: get every track in your library ready to play, hear how two of them mix, and send it all to Rekordbox."
+		"description": "The desktop app for DJs: get every track in your library ready to play, hear how two of them mix, and send it all to your DJ Library."
 	},
 	"nav": {
 		"home": "Home",
@@ -88,7 +88,7 @@
 		},
 		"mix": {
 			"question": "What do I play after it?",
-			"body": "Find the next track by tempo and key, hear the two together, and send playlists and cues to Rekordbox.",
+			"body": "Find the next track by tempo and key, hear the two together, and send playlists and cues to your DJ Library.",
 			"cta": "See Mix Studio",
 			"set": [
 				"Night Signal",
@@ -109,7 +109,7 @@
 					"body": "Tried a new folder structure and changed your mind? One click puts the files back."
 				},
 				{
-					"title": "Rekordbox is backed up first",
+					"title": "Your library is backed up first",
 					"body": "Before every Sync. The cues you already have are never touched."
 				},
 				{
@@ -180,7 +180,7 @@
 		],
 		"sections": {
 			"title": "Know where the drop is before you load it.",
-			"body": "Every analyzed track gets a map, from intro to outro. Play from any part, and accept the cues the app suggests to have them added to Rekordbox.",
+			"body": "Every analyzed track gets a map, from intro to outro. Play from any part, and accept the cues the app suggests to have them added to your DJ Library.",
 			"note": "Section times, playing from a section and suggested cues are part of Pro. They are estimates, so nothing is added until you approve it.",
 			"picture": "A track drawn as its parts: intro, groove, breakdown, build-up, drop, breakdown, drop and outro",
 			"parts": {
