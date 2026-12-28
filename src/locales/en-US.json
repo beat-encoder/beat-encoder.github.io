@@ -64,6 +64,12 @@
 		"subtitle": "One app that gets every track in your library ready to play, then lets you hear how they fit together before the night.",
 		"download": "Download free",
 		"note": "For Mac and Windows. Your music never leaves your computer.",
+		"film": {
+			"play": "Watch the film",
+			"length": "30 seconds, with sound",
+			"label": "Beat Encoder Utilities film",
+			"close": "Close the film"
+		},
 		"hub": {
 			"question": "Is this track good enough to play?",
 			"body": "See what each track still needs, then fix it on the spot: sound quality, tags, loudness and folders.",

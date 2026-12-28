@@ -1,6 +1,7 @@
 import { ArrowDown } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { FilmThumb } from "../components/FilmThumb";
 import { MixDeck } from "../components/MixDeck";
 
 /** The promise, and under it two tracks that slide onto one another's beat. */
@@ -23,12 +24,15 @@ export function Hero() {
         <div className="mt-7 flex flex-wrap items-end justify-between gap-x-12 gap-y-6">
           <p className="max-w-lg text-lg leading-relaxed text-fog">{t("home.subtitle")}</p>
           <div>
-            <a
-              href="#download"
-              className="inline-flex min-h-12 items-center gap-2 rounded-full bg-paper px-7 font-bold text-black hover:bg-white"
-            >
-              {t("home.download")} <ArrowDown size={17} aria-hidden />
-            </a>
+            <div className="flex flex-wrap items-center gap-x-7 gap-y-5">
+              <a
+                href="#download"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-paper px-7 font-bold text-black hover:bg-white"
+              >
+                {t("home.download")} <ArrowDown size={17} aria-hidden />
+              </a>
+              <FilmThumb />
+            </div>
             <p className="mt-3 text-sm text-muted">{t("home.note")}</p>
           </div>
         </div>
