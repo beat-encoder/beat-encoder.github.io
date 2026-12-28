@@ -34,6 +34,10 @@
 }
 
 html { scroll-behavior: smooth; background: var(--color-ink); overflow-x: clip; }
+/* A zoomed picture: the page behind stays put, and keeps the scrollbar's space. */
+html:has(dialog[open]) { overflow: hidden; }
+html:has(dialog[open]) body { padding-right: var(--scrollbar, 0px); }
+html:has(dialog[open]) .gh-root { right: var(--scrollbar, 0px); }
 body { margin: 0; background: var(--color-ink); color: var(--color-paper); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
 ::selection { background: var(--color-accent); color: white; }
 ::-webkit-scrollbar { width: 10px; }
