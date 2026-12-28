@@ -64,6 +64,12 @@
 		"subtitle": "Um app que deixa cada track da sua biblioteca pronta pra tocar e ainda mostra como elas combinam, antes da noite começar.",
 		"download": "Baixar grátis",
 		"note": "Para Mac e Windows. Sua música nunca sai do seu computador.",
+		"film": {
+			"play": "Assista ao filme",
+			"length": "30 segundos, com som",
+			"label": "Filme do Beat Encoder Utilities",
+			"close": "Fechar o filme"
+		},
 		"hub": {
 			"question": "Essa track está boa pra tocar?",
 			"body": "Veja o que falta em cada track e resolva na hora: qualidade do som, tags, volume e pastas.",
