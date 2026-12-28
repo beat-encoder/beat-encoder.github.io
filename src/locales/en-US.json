@@ -90,11 +90,11 @@
 				"meta": "Club · Streaming · Conservative"
 			},
 			{
-				"name": "Rekordbox & Playlists",
+				"name": "DJ Library & Playlists",
 				"tagline": "From your library to your next set.",
-				"description": "Browse your Rekordbox playlists, build new ones from your cleaned and graded library, and send the changes straight back. Beat Encoder backs up your Rekordbox library first and keeps your cues when files move.",
+				"description": "Browse the playlists in your DJ Library, build new ones from your cleaned and graded tracks, and send the changes straight back. Beat Encoder backs up your DJ Library first and keeps your cues when files move.",
 				"bullets": [
-					"Edit Rekordbox playlists and Sync them back, after an automatic backup",
+					"Edit your playlists and Sync them back, after an automatic backup",
 					"Find the next track by tempo and key, and hear the transition before you play it (Pro)",
 					"Accept suggested cues and Sync adds them as memory cues, never touching yours (Pro)",
 					"Moved files keep their cues and history; export any playlist as M3U8"
@@ -362,7 +362,7 @@
 			"Spectrum",
 			"Tag Fixer",
 			"Normalizer",
-			"Rekordbox",
+			"Playlists",
 			"Settings"
 		],
 		"ready": "Ready"

@@ -25,7 +25,7 @@ export const TOOL_DEFS: Array<{ id: string; icon: LucideIcon }> = [
   { id: "spectrum", icon: AudioLines },
   { id: "tagfix", icon: Tags },
   { id: "normalizer", icon: Volume2 },
-  { id: "rekordbox", icon: ListMusic },
+  { id: "playlists", icon: ListMusic },
 ];
 
 // Installers live in GitHub Releases on this repo under fixed names, uploaded by
