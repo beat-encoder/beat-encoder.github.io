@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { FilmThumb } from "../components/FilmThumb";
 import { MixDemo } from "../components/MixDemo";
 import { NextPage } from "../components/NextPage";
 import { Page } from "../components/Page";
@@ -253,7 +254,7 @@ export default function MixStudio() {
   const { t } = useTranslation();
   return (
     <Page meta="mix.meta">
-      <PageHero of="mix" name="Mix Studio">
+      <PageHero of="mix" name="Mix Studio" film={<FilmThumb of="mix" />}>
         <p className="mx-auto mt-10 max-w-6xl px-5 text-base font-semibold text-paper md:px-8">
           {t("mix.demo.hint")}
         </p>

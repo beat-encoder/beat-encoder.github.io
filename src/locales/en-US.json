@@ -244,6 +244,9 @@
 		"titleA": "Hear the mix",
 		"titleB": "before the dancefloor does.",
 		"subtitle": "Line up two tracks bar by bar, listen to them together and keep the transition. Then send your playlists and cues to your DJ Library.",
+		"film": {
+			"label": "Mix Studio film"
+		},
 		"demo": {
 			"hint": "Try it: the incoming track is one beat late. Move it until the kicks line up.",
 			"out": "Out",
