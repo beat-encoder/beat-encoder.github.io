@@ -244,6 +244,9 @@
 		"titleA": "Ouça o mix",
 		"titleB": "antes da pista.",
 		"subtitle": "Alinhe duas tracks compasso a compasso, ouça as duas juntas e guarde a transição. Depois mande suas playlists e cues pra sua biblioteca de DJ.",
+		"film": {
+			"label": "Filme do Mix Studio"
+		},
 		"demo": {
 			"hint": "Experimente: a track que entra está uma batida atrasada. Mova até os kicks baterem juntos.",
 			"out": "Sai",

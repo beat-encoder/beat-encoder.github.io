@@ -31,7 +31,7 @@ export function Hero() {
               >
                 {t("home.download")} <ArrowDown size={17} aria-hidden />
               </a>
-              <FilmThumb />
+              <FilmThumb of="home" />
             </div>
             <p className="mt-3 text-sm text-muted">{t("home.note")}</p>
           </div>

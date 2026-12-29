@@ -1,12 +1,21 @@
 import { Play, X } from "lucide-react";
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import filmEn from "../film/film-en-us.mp4";
-import filmPt from "../film/film-pt-br.mp4";
-import thumb from "../film/thumb.webp";
+import homeEn from "../film/film-en-us.mp4";
+import homePt from "../film/film-pt-br.mp4";
+import mixEn from "../film/mix-studio-en-us.mp4";
+import mixPt from "../film/mix-studio-pt-br.mp4";
+import mixThumb from "../film/mix-studio-thumb.webp";
+import homeThumb from "../film/thumb.webp";
 
-/** A small picture that opens the 30-second film over the page, in the page's language. The video is only fetched then. */
-export function FilmThumb() {
+const FILMS = {
+  home: { en: homeEn, pt: homePt, thumb: homeThumb },
+  mix: { en: mixEn, pt: mixPt, thumb: mixThumb },
+};
+
+/** A small picture that opens a page's 30-second film over it, in the page's language. The video is only fetched then. */
+export function FilmThumb({ of }: { of: keyof typeof FILMS }) {
+  const film = FILMS[of];
   const { t, i18n } = useTranslation();
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
@@ -26,7 +35,7 @@ export function FilmThumb() {
         className="group flex cursor-pointer items-center gap-3.5 text-left"
       >
         <span className="relative block aspect-video w-32 shrink-0 overflow-hidden rounded-lg border border-line transition-colors group-hover:border-btn">
-          <img src={thumb} alt="" width={480} height={270} className="h-full w-full object-cover" />
+          <img src={film.thumb} alt="" width={480} height={270} className="h-full w-full object-cover" />
           <span className="absolute bottom-1.5 left-1.5 grid h-7 w-7 place-items-center rounded-full bg-paper text-black group-hover:bg-white">
             <Play size={13} fill="currentColor" className="translate-x-px" aria-hidden />
           </span>
@@ -39,7 +48,7 @@ export function FilmThumb() {
       {/* A click beside the film closes it, and so does Esc. */}
       <dialog
         ref={dialog}
-        aria-label={t("home.film.label")}
+        aria-label={t(`${of}.film.label`)}
         onClose={() => setOpen(false)}
         onClick={(e) => {
           if (!(e.target instanceof HTMLVideoElement)) dialog.current?.close();
@@ -56,7 +65,7 @@ export function FilmThumb() {
         <div className="grid h-full place-items-center p-4">
           {open && (
             <video
-              src={i18n.language === "pt-BR" ? filmPt : filmEn}
+              src={i18n.language === "pt-BR" ? film.pt : film.en}
               className="aspect-video w-[min(100%,72rem,calc((100dvh-2rem)*16/9))] rounded-xl bg-black"
               controls
               autoPlay
