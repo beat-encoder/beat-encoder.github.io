@@ -310,7 +310,7 @@
 		},
 		"cues": {
 			"title": "Take the plan to the decks.",
-			"body": "Add memory cues where the transition starts and where the bass swaps, in both tracks. In your DJ Library, each one is named after the other track.",
+			"body": "Add memory cues where the transition starts and where the bass swaps, in both tracks. Each one is named for what happens there, so you can tell them apart on the decks.",
 			"limit": "A track in your DJ Library holds up to ten memory cues. If one is full, the app tells you which cues are still waiting."
 		},
 		"sync": {
