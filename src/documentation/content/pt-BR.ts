@@ -59,7 +59,7 @@ const content: DocContent = {
           id: "mix",
           title: "Monte e leve seu set",
           blocks: [
-            "No Mix Studio você monta playlists, ouve como duas tracks combinam e grava o resultado na sua biblioteca de DJ.",
+            "No Mix Studio você monta playlists, ouve como duas tracks combinam, toca o set inteiro e grava o resultado na sua biblioteca de DJ.",
             { cards: ["playlists", "next-track", "transitions", "sync", "export-m3u8"] },
           ],
         },
@@ -646,7 +646,7 @@ const content: DocContent = {
 
     playlists: {
       title: "Playlists",
-      summary: "Veja as playlists da sua biblioteca de DJ, edite e monte as suas.",
+      summary: "Veja as playlists da sua biblioteca de DJ, edite, monte as suas e ouça como um set.",
       sections: [
         {
           id: "open",
@@ -656,7 +656,7 @@ const content: DocContent = {
               steps: [
                 "Abra seu software de DJ pelo menos uma vez neste computador, pra que ele tenha uma biblioteca.",
                 "Abra o **Mix Studio**. As playlists da sua biblioteca de DJ ficam à esquerda, abaixo de **Suas playlists**.",
-                "Escolha uma pra ver as tracks e dê play em qualquer uma. **Atualizar** lê a biblioteca de novo.",
+                "Escolha uma pra ver as tracks e dê play em qualquer uma pra [ouvir a playlist dali em diante](/documentation/playlists/#play). **Atualizar** lê a biblioteca de novo.",
               ],
             },
             {
@@ -695,6 +695,51 @@ const content: DocContent = {
           blocks: [
             "Você pode adicionar, remover, reordenar, renomear, duplicar e excluir. Sua biblioteca de DJ não muda até você [sincronizar](/documentation/sync/); até lá, a playlist editada fica marcada e pode voltar a ser como era.",
             "**Copiar para minhas playlists** cria uma cópia separada pra você mexer. Playlists inteligentes são preenchidas pelas próprias regras, então aqui são só leitura, mas dá pra copiar.",
+          ],
+        },
+        {
+          id: "play",
+          title: "Ouça a playlist inteira",
+          blocks: [
+            {
+              steps: [
+                "Dê play na track em que você quer começar. Ela toca do início, e as seguintes vêm depois, na ordem.",
+                "Use o player na parte de baixo do app pra pausar, pra avançar ou voltar dentro da track, ou pra ir pra **Faixa anterior** ou pra **Próxima faixa**.",
+                "Veja em **A seguir**, no player, qual track vem depois e como ela entra.",
+              ],
+            },
+            "A música continua quando você abre outra playlist ou outra página do app. Uma prévia que você toca em outro lugar pausa o player; dê play nele pra continuar.",
+            "Você pode mudar a playlist enquanto ela toca, e o player segue a ordem nova. Uma track sem arquivo, como as de um serviço de streaming, é pulada, e o player diz qual foi.",
+          ],
+        },
+        {
+          id: "mix",
+          title: "Mixe as tracks enquanto tocam",
+          pro: true,
+          blocks: [
+            "Com **Mixar** ligado no player, cada track é mixada na seguinte. Ele começa ligado toda vez que você abre o app. Depois do nome da próxima track, o player diz como ela entra:",
+            {
+              list: [
+                "**mix salvo**: você salvou uma [transição](/documentation/transitions/) pra essas duas tracks, e ela toca como você salvou.",
+                "**mix padrão**: você não salvou nenhuma, então o app mixa as duas como a tela de transição as abriria: em 16 compassos, ou 8 se não houver espaço, com **Fade** e **Troca de graves** ligados.",
+                "**sem mix**: a próxima track começa quando esta termina. O player dá o motivo.",
+              ],
+            },
+            "No mix, a track que entra toca no BPM da outra. Depois ela volta pro próprio BPM ao longo de 8 compassos.",
+            {
+              table: {
+                head: ["Motivo de não ter mix", "O que quer dizer"],
+                rows: [
+                  ["**sem grade de batidas**", "Uma das duas tracks não foi analisada no seu software de DJ. Analise por lá, depois feche o player e dê play de novo"],
+                  ["**andamentos muito distantes**", "A diferença de BPM passa de 6%, mesmo na metade ou no dobro do tempo"],
+                  ["**curta demais**", "Uma das duas não tem espaço pra um mix de 8 compassos"],
+                  ["**colide com o último mix**", "Este mix começaria antes de o anterior terminar"],
+                  ["**já passou do início**", "A track já passou do ponto em que o mix começaria, por exemplo porque você avançou nela"],
+                  ["**Mixar está desligado**", "Escolha **Mixar** no player pra ligar"],
+                ],
+              },
+            },
+            "No plano gratuito, não dá pra ligar **Mixar**, e as tracks tocam uma depois da outra.",
           ],
         },
         {
@@ -738,6 +783,7 @@ const content: DocContent = {
                 caption: "Sugestões para uma track em 9A a 123 BPM: primeiro o mesmo tom, depois os tons vizinhos.",
               },
             },
+            "Dê play numa sugestão pra ouvir só ela. Se uma playlist estava tocando, ela para.",
             "Uma sugestão fica a até 6% do BPM, ou encaixa na metade ou no dobro do tempo. A track escolhida precisa ter BPM e tom, das tags ou de uma [análise](/documentation/spectrum-quality/#bpm-key).",
           ],
         },
@@ -808,6 +854,14 @@ const content: DocContent = {
           ],
         },
         {
+          id: "memory-cues",
+          title: "Comece num memory cue",
+          blocks: [
+            "Os memory cues que a track tem na sua biblioteca de DJ aparecem marcados nas formas de onda, cada um com sua cor. Passe o mouse numa marca pra ver o nome, o compasso e o tempo do cue.",
+            "Clique numa marca pra começar ali a sobreposição daquela track. Hot cues não aparecem.",
+          ],
+        },
+        {
           id: "bass",
           title: "Evite o choque de graves",
           blocks: [
@@ -827,12 +881,12 @@ const content: DocContent = {
           blocks: [
             {
               steps: [
-                "Escolha **Salvar**. A transição estará lá sempre que essas duas tracks se encontrarem nessa ordem, em qualquer playlist.",
-                "Escolha **Adicionar cues** pra marcar onde a transição começa e onde os graves trocam, nas duas tracks.",
-                "[Sincronize](/documentation/sync/) pra gravar na sua biblioteca de DJ como memory cues, cada um com o nome da outra track.",
+                "Escolha **Salvar**. A transição estará lá sempre que essas duas tracks se encontrarem nessa ordem, em qualquer playlist, e você a ouve quando [toca a playlist inteira](/documentation/playlists/#mix).",
+                "Escolha **Adicionar cues** pra marcar onde a transição começa e, com **Troca de graves** ligada, onde os graves trocam de track, nas duas tracks.",
+                "[Sincronize](/documentation/sync/) pra gravar na sua biblioteca de DJ como memory cues. Os nomes são em inglês: o começo se chama **Outro Mix start** na track que sai e **Intro Mix start** na que entra. O outro cue se chama **Bass swap** nas duas.",
               ],
             },
-            "Até sincronizar, **Desfazer cues** remove os que estão esperando. Os que já estão na sua biblioteca de DJ nunca são alterados, então remova esses no seu software de DJ.",
+            "Até sincronizar, **Desfazer cues** remove os que estão esperando. Os que já estão na sua biblioteca de DJ nunca são alterados, então remova esses no seu software de DJ. Cues sincronizados antes da versão 0.4.1 mantêm os nomes antigos.",
           ],
         },
       ],
@@ -1046,6 +1100,7 @@ const content: DocContent = {
                   ["Seções da faixa e cues sugeridos", "Só os nomes", "Incluído"],
                   ["Normalizador de Volume", "—", "Incluído"],
                   ["Playlists e faixas compatíveis", "Incluído", "Incluído"],
+                  ["Ouvir a playlist inteira", "Uma track depois da outra", "Com mix"],
                   ["Transições", "—", "Incluído"],
                   ["Sincronizações e exportações M3U8", "10 no total", "Ilimitado"],
                   ["Computadores", "Um por vez", "Até 3"],
@@ -1144,6 +1199,11 @@ const content: DocContent = {
           id: "no-transition",
           title: "Uma transição não toca",
           blocks: ["As duas tracks precisam de grade de batidas e forma de onda do seu software de DJ. O app diz em qual delas falta algo. Adicione essa track à sua biblioteca de DJ, analise por lá e escolha **Atualizar**."],
+        },
+        {
+          id: "no-mix",
+          title: "A playlist toca sem mixar",
+          blocks: ["Olhe o player: depois de **sem mix** ele dá o motivo. Mixar faz parte do Pro e precisa das duas tracks analisadas no seu software de DJ. Veja [o que cada motivo quer dizer](/documentation/playlists/#mix)."],
         },
         {
           id: "file-in-use",

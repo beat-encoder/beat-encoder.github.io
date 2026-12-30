@@ -59,7 +59,7 @@ const content: DocContent = {
           id: "mix",
           title: "Build and take your set",
           blocks: [
-            "Mix Studio is where you put playlists together, hear how two tracks mix and write the result to your DJ Library.",
+            "Mix Studio is where you put playlists together, hear how two tracks mix, play the whole set and write the result to your DJ Library.",
             { cards: ["playlists", "next-track", "transitions", "sync", "export-m3u8"] },
           ],
         },
@@ -646,7 +646,7 @@ const content: DocContent = {
 
     playlists: {
       title: "Playlists",
-      summary: "Browse the playlists in your DJ Library, edit them and build your own.",
+      summary: "Browse the playlists in your DJ Library, edit them, build your own and play them as a set.",
       sections: [
         {
           id: "open",
@@ -656,7 +656,7 @@ const content: DocContent = {
               steps: [
                 "Open your DJ software at least once on this computer, so that it has a library.",
                 "Open **Mix Studio**. The playlists from your DJ Library are listed on the left, below **Your playlists**.",
-                "Choose one to see its tracks, and press play on any of them. **Refresh** reads the library again.",
+                "Choose one to see its tracks, and press play on any of them to [hear the playlist from there](/documentation/playlists/#play). **Refresh** reads the library again.",
               ],
             },
             {
@@ -695,6 +695,51 @@ const content: DocContent = {
           blocks: [
             "You can add, remove, reorder, rename, duplicate and delete. Your DJ Library doesn't change until you [Sync](/documentation/sync/); until then an edited playlist is marked and can go back to how it was.",
             "**Copy to my playlists** gives you a separate copy to work on. Smart playlists are filled by their own rules, so they are read-only here, but you can copy them.",
+          ],
+        },
+        {
+          id: "play",
+          title: "Play a playlist through",
+          blocks: [
+            {
+              steps: [
+                "Press play on the track you want to start from. It plays from its beginning, and the tracks after it follow in order.",
+                "Use the player at the bottom of the app to pause, to move within the track, or to go to the **Previous track** or the **Next track**.",
+                "Look at **Next** in the player to see which track comes next and how it comes in.",
+              ],
+            },
+            "The music goes on when you open another playlist or another page of the app. A preview that you start somewhere else pauses it; press play in the player to go on.",
+            "You can change the playlist while it plays, and the player follows the new order. A track without a file, such as one from a streaming service, is skipped, and the player tells you which.",
+          ],
+        },
+        {
+          id: "mix",
+          title: "Mix the tracks as they play",
+          pro: true,
+          blocks: [
+            "With **Mix** on in the player, each track is mixed into the next. It is on every time you open the app. After the name of the next track, the player says how it comes in:",
+            {
+              list: [
+                "**saved mix**: you saved a [transition](/documentation/transitions/) for these two tracks, and you hear it as you saved it.",
+                "**default mix**: you haven't saved one, so the app mixes them the way the transition view would open them: over 16 bars, or 8 if there isn't room, with **Fade** and **Bass swap** on.",
+                "**no mix**: the next track starts when this one ends. The player gives the reason.",
+              ],
+            },
+            "In a mix, the incoming track plays at the tempo of the other one. It then goes back to its own over 8 bars.",
+            {
+              table: {
+                head: ["Reason for no mix", "What it means"],
+                rows: [
+                  ["**no beat grid**", "One of the two tracks isn't analyzed in your DJ software. Analyze it there, then close the player and press play again"],
+                  ["**tempos too far apart**", "They are more than 6% apart, also at half or double time"],
+                  ["**too short**", "One of the two has no room for a mix of 8 bars"],
+                  ["**clashes with the last mix**", "This mix would begin before the previous one is over"],
+                  ["**past its start**", "The track is already past the point where the mix would begin, for example because you moved ahead in it"],
+                  ["**Mix is off**", "Choose **Mix** in the player to turn it on"],
+                ],
+              },
+            },
+            "On the free plan, **Mix** can't be turned on and the tracks play one after the other.",
           ],
         },
         {
@@ -738,6 +783,7 @@ const content: DocContent = {
                 caption: "Suggestions for a track in 9A at 123 BPM: first the same key, then the keys next to it.",
               },
             },
+            "Press play on a suggestion to hear it on its own. If a playlist was playing, this ends it.",
             "A suggestion is within 6% of the tempo, or fits at half or double time. The track you choose needs a BPM and a key, from its tags or from an [analysis](/documentation/spectrum-quality/#bpm-key).",
           ],
         },
@@ -808,6 +854,14 @@ const content: DocContent = {
           ],
         },
         {
+          id: "memory-cues",
+          title: "Start from a memory cue",
+          blocks: [
+            "The memory cues that a track has in your DJ Library are marked on its waveforms, each in its own color. Point at a mark to see the cue's name, bar and time.",
+            "Click a mark to start the overlap of that track there. Hot cues aren't shown.",
+          ],
+        },
+        {
           id: "bass",
           title: "Avoid a bass clash",
           blocks: [
@@ -827,12 +881,12 @@ const content: DocContent = {
           blocks: [
             {
               steps: [
-                "Choose **Save**. The transition is there whenever these two tracks meet in this order, in any playlist.",
-                "Choose **Add cues** to mark where the transition starts and where the bass swaps, in both tracks.",
-                "[Sync](/documentation/sync/) to write them to your DJ Library as memory cues, each named after the other track.",
+                "Choose **Save**. The transition is there whenever these two tracks meet in this order, in any playlist, and you hear it when you [play the playlist through](/documentation/playlists/#mix).",
+                "Choose **Add cues** to mark where the transition starts and, with **Bass swap** on, where the bass changes track, in both tracks.",
+                "[Sync](/documentation/sync/) to write them to your DJ Library as memory cues. The start is called **Outro Mix start** in the track going out and **Intro Mix start** in the one coming in. The other cue is called **Bass swap** in both.",
               ],
             },
-            "Until you Sync, **Take back** removes the cues that are waiting. Cues that are already in your DJ Library are never changed, so remove those in your DJ software.",
+            "Until you Sync, **Take back** removes the cues that are waiting. Cues that are already in your DJ Library are never changed, so remove those in your DJ software. Cues you synced before version 0.4.1 keep their old names.",
           ],
         },
       ],
@@ -1046,6 +1100,7 @@ const content: DocContent = {
                   ["Track sections and suggested cues", "Names only", "Included"],
                   ["Volume Normalizer", "—", "Included"],
                   ["Playlists and compatible tracks", "Included", "Included"],
+                  ["Playing a playlist through", "One track after the other", "Mixed"],
                   ["Transitions", "—", "Included"],
                   ["Syncs and M3U8 exports", "10 in total", "Unlimited"],
                   ["Computers", "One at a time", "Up to 3"],
@@ -1144,6 +1199,11 @@ const content: DocContent = {
           id: "no-transition",
           title: "A transition can't be played",
           blocks: ["Both tracks need a beat grid and a waveform from your DJ software. The app says which track is missing something. Add that track to your DJ Library, analyze it there, then choose **Refresh**."],
+        },
+        {
+          id: "no-mix",
+          title: "A playlist plays without mixing",
+          blocks: ["Look at the player: after **no mix** it gives the reason. Mixing is part of Pro and needs both tracks analyzed in your DJ software. See [what each reason means](/documentation/playlists/#mix)."],
         },
         {
           id: "file-in-use",
