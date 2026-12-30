@@ -310,7 +310,7 @@
 		},
 		"cues": {
 			"title": "Leve o plano pras decks.",
-			"body": "Adicione memory cues onde a transição começa e onde os graves trocam, nas duas tracks. Na sua biblioteca de DJ, cada um leva o nome da outra track.",
+			"body": "Adicione memory cues onde a transição começa e onde os graves trocam, nas duas tracks. Cada um leva o nome do que acontece ali, pra você reconhecer nas decks.",
 			"limit": "Cada track da sua biblioteca de DJ guarda até dez memory cues. Se estiver cheia, o app mostra quais cues continuam aguardando."
 		},
 		"sync": {

@@ -147,12 +147,12 @@ const CUES = [
   {
     track: "Night Signal",
     at: [58, 76],
-    names: ["Start: Low Tide", "Bass swap: Low Tide"],
+    names: ["Outro Mix start", "Bass swap"],
   },
   {
     track: "Low Tide",
     at: [2, 20],
-    names: ["Start from: Night Signal", "Bass swap from: Night Signal"],
+    names: ["Intro Mix start", "Bass swap"],
   },
 ];
 const BARS = Array.from(
