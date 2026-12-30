@@ -1,5 +1,6 @@
 import libraryOrganizer from "../images/pt-BR/library-organizer.webp";
 import nextTrack from "../images/pt-BR/next-track.webp";
+import playlistPlayer from "../images/pt-BR/playlist-player.webp";
 import spectrumQuality from "../images/pt-BR/spectrum-quality.webp";
 import tagFixer from "../images/pt-BR/tag-fixer.webp";
 import trackHub from "../images/pt-BR/track-hub.webp";
@@ -708,6 +709,15 @@ const content: DocContent = {
                 "Veja em **A seguir**, no player, qual track vem depois e como ela entra.",
               ],
             },
+            {
+              image: {
+                src: playlistPlayer,
+                width: 2352,
+                height: 1180,
+                alt: "Uma playlist no Mix Studio com a terceira track, Salt Lanterns, tocando. O player embaixo tem o botão de tocar, Anterior, Próxima, o botão Mixar, o texto A seguir: Warm Static, mix salvo, e uma barra pra avançar ou voltar na track.",
+                caption: "O player embaixo: Salt Lanterns está tocando, e a seguir vem Warm Static, com a transição salva pras duas.",
+              },
+            },
             "A música continua quando você abre outra playlist ou outra página do app. Uma prévia que você toca em outro lugar pausa o player; dê play nele pra continuar.",
             "Você pode mudar a playlist enquanto ela toca, e o player segue a ordem nova. Uma track sem arquivo, como as de um serviço de streaming, é pulada, e o player diz qual foi.",
           ],
@@ -844,10 +854,10 @@ const content: DocContent = {
             {
               image: {
                 src: transitions,
-                width: 1864,
-                height: 890,
-                alt: "A tela de transição com Salt Lanterns saindo em cima e Warm Static entrando embaixo. Linhas azuis marcam uma sobreposição de 16 compassos. Na primeira metade a track que entra vai subindo, e na segunda a que sai vai baixando. Uma linha tracejada marca o meio, onde os graves passam de uma track pra outra.",
-                caption: "A sobreposição fica entre as linhas azuis, e os graves trocam de track na tracejada. As faixas finas mostram as duas tracks inteiras, com a sobreposição em destaque.",
+                width: 1992,
+                height: 868,
+                alt: "A tela de transição com Salt Lanterns saindo em cima e Warm Static entrando embaixo. Linhas azuis marcam uma sobreposição de 16 compassos. Na primeira metade a track que entra vai subindo, e na segunda a que sai vai baixando. Uma linha tracejada marca o meio, onde os graves passam de uma track pra outra. Triângulos coloridos marcam os memory cues das duas tracks, e os oito últimos compassos da sobreposição estão em vermelho.",
+                caption: "A sobreposição fica entre as linhas azuis, e os graves trocam de track na tracejada. Os triângulos são memory cues. As faixas finas mostram as duas tracks inteiras, com a sobreposição em destaque.",
               },
             },
             { note: "Os kicks não batem, mesmo com os compassos alinhados? A grade deve estar contando a partir da batida errada. Em **Mover por**, escolha **Batidas** e mova a track uma batida por vez." },

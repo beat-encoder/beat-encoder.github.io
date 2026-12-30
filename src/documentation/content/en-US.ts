@@ -1,5 +1,6 @@
 import libraryOrganizer from "../images/en-US/library-organizer.webp";
 import nextTrack from "../images/en-US/next-track.webp";
+import playlistPlayer from "../images/en-US/playlist-player.webp";
 import spectrumQuality from "../images/en-US/spectrum-quality.webp";
 import tagFixer from "../images/en-US/tag-fixer.webp";
 import trackHub from "../images/en-US/track-hub.webp";
@@ -708,6 +709,15 @@ const content: DocContent = {
                 "Look at **Next** in the player to see which track comes next and how it comes in.",
               ],
             },
+            {
+              image: {
+                src: playlistPlayer,
+                width: 2352,
+                height: 1180,
+                alt: "A playlist in Mix Studio with its third track, Salt Lanterns, playing. The player below has the play button, Previous, Next, the Mix button, the text Next: Warm Static, saved mix, and a bar to move within the track.",
+                caption: "The player at the bottom: Salt Lanterns is playing, and Warm Static comes next with the transition saved for the two.",
+              },
+            },
             "The music goes on when you open another playlist or another page of the app. A preview that you start somewhere else pauses it; press play in the player to go on.",
             "You can change the playlist while it plays, and the player follows the new order. A track without a file, such as one from a streaming service, is skipped, and the player tells you which.",
           ],
@@ -844,10 +854,10 @@ const content: DocContent = {
             {
               image: {
                 src: transitions,
-                width: 1864,
-                height: 890,
-                alt: "The transition view with Salt Lanterns going out on top and Warm Static coming in below. Blue lines mark an overlap of 16 bars. In its first half the incoming track gets louder, and in the second the outgoing one gets quieter. A dashed line marks the middle, where the bass changes track.",
-                caption: "The overlap is between the blue lines, and the bass changes track at the dashed one. The thin strips show both tracks whole, with the overlap framed.",
+                width: 1992,
+                height: 808,
+                alt: "The transition view with Salt Lanterns going out on top and Warm Static coming in below. Blue lines mark an overlap of 16 bars. In its first half the incoming track gets louder, and in the second the outgoing one gets quieter. A dashed line marks the middle, where the bass changes track. Colored triangles mark the memory cues of both tracks, and the last eight bars of the overlap are red.",
+                caption: "The overlap is between the blue lines, and the bass changes track at the dashed one. The triangles are memory cues. The thin strips show both tracks whole, with the overlap framed.",
               },
             },
             { note: "Do the kicks miss each other although the bars line up? The beat grid probably counts from the wrong beat. Set **Move by** to **Beats** and move a track one beat at a time." },
